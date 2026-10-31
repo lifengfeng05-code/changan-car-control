@@ -23,3 +23,6 @@ Thumbs.db
 # 运行时产物
 *.log
 *.hprof
+*.zip
+*.7z
+*.rar
