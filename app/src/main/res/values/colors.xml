@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 长安APP浅色主题 -->
+    <color name="colorPrimary">#007AFF</color>
+    <color name="colorPrimaryDark">#0062CC</color>
+    <color name="colorAccent">#007AFF</color>
+
+    <!-- 背景颜色 -->
+    <color name="bg_primary">#FFFFFF</color>
+    <color name="bg_secondary">#F5F5F5</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_button">#F5F5F5</color>
+    <color name="bg_button_pressed">#E8E8E8</color>
+
+    <!-- 文字颜色 -->
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_hint">#999999</color>
+
+    <!-- 功能颜色 -->
+    <color name="success">#34C759</color>
+    <color name="warning">#FF9500</color>
+    <color name="danger">#FF3B30</color>
+    <color name="info">#007AFF</color>
+
+    <!-- 控车按钮颜色 -->
+    <color name="btn_unlock">#34C759</color>
+    <color name="btn_lock">#FF3B30</color>
+    <color name="btn_engine_start">#FF9500</color>
+    <color name="btn_ac">#007AFF</color>
+    <color name="btn_window">#5AC8FA</color>
+    <color name="btn_trunk">#AF52DE</color>
+    <color name="btn_find">#FF6B35</color>
+
+    <!-- 底部导航 -->
+    <color name="nav_selected">#007AFF</color>
+    <color name="nav_unselected">#999999</color>
+
+    <color name="divider">#E5E5EA</color>
+    <color name="shadow">#1A000000</color>
+</resources>

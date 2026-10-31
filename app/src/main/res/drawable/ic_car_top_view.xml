@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 简易车辆俯视轮廓矢量图 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="120dp"
+    android:viewportWidth="160"
+    android:viewportHeight="120">
+
+    <!-- 车身主体（白色） -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,80 L20,65 L10,50 L10,35 L20,20 L35,18 L125,18 L140,20 L150,35 L150,50 L140,65 L125,80 L135,95 L120,100 L35,100 L25,95 Z" />
+
+    <!-- 车顶/车窗（深灰色） -->
+    <path
+        android:fillColor="#4A4A4A"
+        android:pathData="M45,45 L42,30 L55,22 L105,22 L118,30 L115,45 Z" />
+
+    <!-- 前挡风（浅灰） -->
+    <path
+        android:fillColor="#D0D0D0"
+        android:pathData="M50,40 L48,30 L58,24 L65,24 L65,40 Z" />
+
+    <!-- 后挡风（浅灰） -->
+    <path
+        android:fillColor="#D0D0D0"
+        android:pathData="M95,40 L95,24 L102,24 L112,30 L110,40 Z" />
+
+    <!-- 左后视镜 -->
+    <path
+        android:fillColor="#4A4A4A"
+        android:pathData="M8,45 L10,40 L15,42 L15,48 L10,50 Z" />
+
+    <!-- 右后视镜 -->
+    <path
+        android:fillColor="#4A4A4A"
+        android:pathData="M152,45 L150,40 L145,42 L145,48 L150,50 Z" />
+
+    <!-- 车身轮廓线 -->
+    <path
+        android:strokeColor="#E0E0E0"
+        android:strokeWidth="0.5"
+        android:fillColor="#00000000"
+        android:pathData="M35,80 L20,65 L10,50 L10,35 L20,20 L35,18 L125,18 L140,20 L150,35 L150,50 L140,65 L125,80 L135,95 L120,100 L35,100 L25,95 Z" />
+</vector>

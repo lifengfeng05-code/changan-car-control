@@ -1,0 +1,300 @@
+[
+ {
+  "id": 0,
+  "label": "解锁",
+  "iconClass": "incallchekon_bs",
+  "cmd": "UnLockDoor",
+  "configId": "doorBtn"
+ },
+ {
+  "id": 1,
+  "label": "闭锁",
+  "iconClass": "incallchekon_js",
+  "cmd": "LockDoor",
+  "configId": "doorBtn"
+ },
+ {
+  "id": 2,
+  "label": "解锁",
+  "iconClass": "incallchekon_bs",
+  "cmd": "UnLockDoor",
+  "configId": "doorBtn"
+ },
+ {
+  "id": 3,
+  "label": "闭锁",
+  "iconClass": "incallchekon_js",
+  "cmd": "LockDoor",
+  "configId": "doorBtn"
+ },
+ {
+  "id": 4,
+  "label": "启动",
+  "iconClass": "incallchekon_qd",
+  "cmd": "OpenEngine",
+  "configId": "engineBtn"
+ },
+ {
+  "id": 5,
+  "label": "熄火",
+  "iconClass": "incallchekon_xh",
+  "cmd": "CloseEngine",
+  "configId": "engineBtn"
+ },
+ {
+  "id": 6,
+  "label": "车窗留缝",
+  "iconClass": "incallchekon_lf",
+  "cmd": "OpenWindow"
+ },
+ {
+  "id": 7,
+  "label": "关闭车窗",
+  "iconClass": "incallchekon_gc",
+  "cmd": "CloseWindow"
+ },
+ {
+  "id": 8,
+  "label": "车窗留缝",
+  "iconClass": "incallchekon_lf",
+  "cmd": "OpenWindow"
+ },
+ {
+  "id": 9,
+  "label": "关闭车窗",
+  "iconClass": "incallchekon_gc",
+  "cmd": "CloseWindow"
+ },
+ {
+  "id": 10,
+  "label": "车窗留缝",
+  "iconClass": "incallchekon_lf",
+  "cmd": "WindowSlit",
+  "configId": "WindowSeamsBtn"
+ },
+ {
+  "id": 11,
+  "label": "关闭车窗",
+  "iconClass": "incallchekon_gc",
+  "cmd": "CloseWindow",
+  "configId": "WindowSeamsBtn"
+ },
+ {
+  "id": 12,
+  "label": "车窗留缝",
+  "iconClass": "incallchekon_lf",
+  "cmd": "WindowSlit",
+  "configId": "WindowSeamsBtn"
+ },
+ {
+  "id": 13,
+  "label": "关闭车窗",
+  "iconClass": "incallchekon_gc",
+  "cmd": "CloseWindow",
+  "configId": "WindowSeamsBtn"
+ },
+ {
+  "id": 14,
+  "label": "天窗起翘",
+  "iconClass": "incallchekon_tcqq",
+  "cmd": "OpenDormer"
+ },
+ {
+  "id": 15,
+  "label": "关闭天窗",
+  "iconClass": "incallchekon_gbtc",
+  "cmd": "CloseDormer"
+ },
+ {
+  "id": 16,
+  "label": "天窗起翘",
+  "iconClass": "incallchekon_tcqq",
+  "cmd": "OpenDormer"
+ },
+ {
+  "id": 17,
+  "label": "关闭天窗",
+  "iconClass": "incallchekon_gbtc",
+  "cmd": "CloseDormer"
+ },
+ {
+  "id": 18,
+  "label": "天窗起翘",
+  "iconClass": "incallchekon_tcqq",
+  "cmd": "SkyWindowLiftUp",
+  "configId": "SkylightWarpingBtn"
+ },
+ {
+  "id": 19,
+  "label": "关闭天窗",
+  "iconClass": "incallchekon_gbtc",
+  "cmd": "CloseDormer",
+  "configId": "SkylightWarpingBtn"
+ },
+ {
+  "id": 20,
+  "label": "天窗起翘",
+  "iconClass": "incallchekon_tcqq",
+  "cmd": "SkyWindowLiftUp",
+  "configId": "SkylightWarpingBtn"
+ },
+ {
+  "id": 21,
+  "label": "关闭天窗",
+  "iconClass": "incallchekon_gbtc",
+  "cmd": "CloseDormer",
+  "configId": "SkylightWarpingBtn"
+ },
+ {
+  "id": 22,
+  "ownConfig": "Fragrance",
+  "configId": "Fragrance",
+  "label": "香氛设置",
+  "iconClass": "incallchekon_xf",
+  "pagePath": "/fragrance",
+  "cmd": [
+   "OpenFragrance",
+   "CloseFragrance"
+  ]
+ },
+ {
+  "id": 23,
+  "label": "慢充枪开",
+  "iconClass": "incallchekon_mcqk",
+  "cmd": "unlockChargingGun",
+  "configId": "chargeLock"
+ },
+ {
+  "id": 24,
+  "label": "开方向盘加热",
+  "iconClass": "incallchekon_fxpjr",
+  "cmd": "SteeringWheelHeating",
+  "otherParams": {
+   "steeringWheelHeating": 0
+  },
+  "configId": "SteeringWheelHeat"
+ },
+ {
+  "id": 25,
+  "label": "关方向盘加热",
+  "iconClass": "incallchekon_fxpjrg",
+  "cmd": "SteeringWheelHeating",
+  "otherParams": {
+   "steeringWheelHeating": 1
+  },
+  "configId": "SteeringWheelHeat"
+ },
+ {
+  "id": 26,
+  "label": "开后备箱",
+  "iconClass": "incallchekon_hbxk",
+  "cmd": "OpenTrunk",
+  "configId": "trunkBtn"
+ },
+ {
+  "id": 27,
+  "label": "关后备箱",
+  "iconClass": "incallchekon_hbxg",
+  "cmd": "CloseTrunk",
+  "configId": "trunkBtn"
+ },
+ {
+  "id": 28,
+  "label": "开后备箱",
+  "iconClass": "incallchekon_hbxk",
+  "cmd": "OpenTrunk",
+  "configId": "trunkBtn"
+ },
+ {
+  "id": 29,
+  "label": "关后备箱",
+  "iconClass": "incallchekon_hbxg",
+  "cmd": "CloseTrunk",
+  "configId": "trunkBtn"
+ },
+ {
+  "id": 30,
+  "ownConfig": "uvgi",
+  "configId": "uvgi",
+  "label": "智能杀菌",
+  "iconClass": "incallchekon_znsj",
+  "pagePath": "/uvgi",
+  "cmd": [
+   "openUltraVioletLight",
+   "closeUltraVioletLight"
+  ]
+ },
+ {
+  "id": 31,
+  "ownConfig": "uvgiPay",
+  "configId": "uvgi",
+  "label": "智能杀菌",
+  "iconClass": "incallchekon_znsj",
+  "pagePath": "/uvgi",
+  "cmd": [
+   "openUltraVioletLight",
+   "closeUltraVioletLight"
+  ]
+ },
+ {
+  "id": 32,
+  "label": "灯光秀开",
+  "iconClass": "incallchekon_dgxk",
+  "cmd": "musicLightShow",
+  "otherParams": {
+   "openOrClose": 1
+  },
+  "configId": "MusicLightShow"
+ },
+ {
+  "id": 33,
+  "ownConfig": "castingItem",
+  "configId": "castingItem",
+  "label": "遥控泊车",
+  "iconClass": "incallchekon_ykbc",
+  "pagePath": "/carAPA",
+  "component": "castingItem"
+ },
+ {
+  "id": 34,
+  "ownConfig": "remoteVideoControl",
+  "configId": "remoteVideoControl",
+  "label": "远控泊车",
+  "iconClass": "incallchekon_znbc",
+  "pagePath": "/remote",
+  "component": "remoteVideoControl"
+ },
+ {
+  "id": 35,
+  "ownConfig": "seatBtn",
+  "configId": "seatBtn",
+  "label": "座椅设置",
+  "iconClass": "incallchekon_zusz",
+  "pagePath": "/seat",
+  "cmd": [
+   "SeatHeating"
+  ]
+ },
+ {
+  "id": 36,
+  "ownConfig": "seatBtnPay",
+  "configId": "seatBtn",
+  "label": "座椅设置",
+  "iconClass": "incallchekon_zusz",
+  "pagePath": "/seat",
+  "cmd": [
+   "SeatHeating"
+  ]
+ },
+ {
+  "id": 37,
+  "ownConfig": "noSubSeatHeat",
+  "configId": "noSubSeatHeat",
+  "label": "座椅设置",
+  "iconClass": "incallchekon_zusz",
+  "pagePath": "/seat",
+  "cmd": [
+   "SeatHeating"
+  ]
+ }
+]

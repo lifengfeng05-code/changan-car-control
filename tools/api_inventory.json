@@ -1,0 +1,6028 @@
+{
+ "/appserver/api/user/getUserInfoByToken": {
+  "methods": [
+   "?"
+  ],
+  "modules": [
+   "DevApp"
+  ],
+  "count": 4,
+  "params": []
+ },
+ "/appService/face/getAllUser": {
+  "methods": [
+   "?"
+  ],
+  "modules": [
+   "DevApp"
+  ],
+  "count": 4,
+  "params": []
+ },
+ "/driverCenter/etc/uploadImg": {
+  "methods": [
+   "?"
+  ],
+  "modules": [
+   "DevApp"
+  ],
+  "count": 4,
+  "params": []
+ },
+ "/driverCenter/etc/credential/getCredentialInfo": {
+  "methods": [
+   "?"
+  ],
+  "modules": [
+   "DevApp"
+  ],
+  "count": 4,
+  "params": []
+ },
+ "/driverCenter/etc/app/api/sendMsgVersionTwo": {
+  "methods": [
+   "?"
+  ],
+  "modules": [
+   "DevApp"
+  ],
+  "count": 4,
+  "params": []
+ },
+ "/driverCenter/etc/app/api/signVersionTwo": {
+  "methods": [
+   "?"
+  ],
+  "modules": [
+   "DevApp"
+  ],
+  "count": 4,
+  "params": []
+ },
+ "/driverCenter/etc/credential/save": {
+  "methods": [
+   "?"
+  ],
+  "modules": [
+   "DevApp"
+  ],
+  "count": 4,
+  "params": []
+ },
+ "/driverCenter/etc/app/api/submitOrder": {
+  "methods": [
+   "?"
+  ],
+  "modules": [
+   "DevApp"
+  ],
+  "count": 4,
+  "params": []
+ },
+ "/driverCenter/etc/app/api/getCmdResult": {
+  "methods": [
+   "?"
+  ],
+  "modules": [
+   "DevApp"
+  ],
+  "count": 4,
+  "params": []
+ },
+ "/driverCenter/etc/app/api/smsCode": {
+  "methods": [
+   "?"
+  ],
+  "modules": [
+   "DevApp"
+  ],
+  "count": 4,
+  "params": []
+ },
+ "/appService/btKey/getCheckCode": {
+  "methods": [
+   "?"
+  ],
+  "modules": [
+   "DevApp"
+  ],
+  "count": 4,
+  "params": []
+ },
+ "/appService/btKey/syncUser": {
+  "methods": [
+   "?"
+  ],
+  "modules": [
+   "DevApp"
+  ],
+  "count": 4,
+  "params": []
+ },
+ "/appService/btKey/getSN": {
+  "methods": [
+   "?"
+  ],
+  "modules": [
+   "DevApp"
+  ],
+  "count": 4,
+  "params": []
+ },
+ "/appService/btKey/bindCar": {
+  "methods": [
+   "?"
+  ],
+  "modules": [
+   "DevApp"
+  ],
+  "count": 4,
+  "params": []
+ },
+ "/cac/api/v1/oauth2/refresh_token": {
+  "methods": [
+   "?"
+  ],
+  "modules": [
+   "DevApp"
+  ],
+  "count": 4,
+  "params": []
+ },
+ "/pages/modules/personCertification/index": {
+  "methods": [
+   "?"
+  ],
+  "modules": [
+   "dist"
+  ],
+  "count": 3,
+  "params": []
+ },
+ "/pages/modules/companyCompleteInfo/index": {
+  "methods": [
+   "?"
+  ],
+  "modules": [
+   "dist"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/pages/modules/completeInfo/index": {
+  "methods": [
+   "?"
+  ],
+  "modules": [
+   "dist"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/pages/modules/signAgreement/signCanvas/index": {
+  "methods": [
+   "?"
+  ],
+  "modules": [
+   "dist"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/api/user/login": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "dist",
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.cubeScenePro",
+   "micro.cn.com.uni.drivingTrack",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 19,
+  "params": [
+   "checkCode",
+   "mobile",
+   "password",
+   "phone",
+   "refreshToken"
+  ]
+ },
+ "/pages/index/index": {
+  "methods": [
+   "?"
+  ],
+  "modules": [
+   "dist"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/pages/modules/signAgreement/index": {
+  "methods": [
+   "?"
+  ],
+  "modules": [
+   "dist"
+  ],
+  "count": 2,
+  "params": []
+ },
+ "/pages/modules/": {
+  "methods": [
+   "?"
+  ],
+  "modules": [
+   "dist"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/pages/modules/commonProblem/index": {
+  "methods": [
+   "?"
+  ],
+  "modules": [
+   "dist"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/pages/modules/certificationLog/index": {
+  "methods": [
+   "?"
+  ],
+  "modules": [
+   "dist"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/pages/modules/infoAudition/index?num=": {
+  "methods": [
+   "?"
+  ],
+  "modules": [
+   "dist"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app2/api/v3/real-name-auth/getRealNameRecord": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "dist"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app2/api/v3/real-name-auth/vinCheck": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "dist"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app2/api/v3/real-name-auth/vinCheckSecondHand": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "dist"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app2/api/v3/real-name-auth/getProtocol": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "dist"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app2/api/v3/real-name-auth/filedown/": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "dist"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app2/api/v3/real-name-auth/getLivingCheckUrl?token=": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "dist"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app2/api/v3/real-name-auth/getLiveRes": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "dist"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app2/api/v2/security/key": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "dist",
+   "micro.cn.com.uni.carList"
+  ],
+  "count": 2,
+  "params": [
+   "carId",
+   "pin"
+  ]
+ },
+ "/appserver/api/user/createStepTwo": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "mobile",
+   "password"
+  ]
+ },
+ "/appserver/api/user/findPasswordStepTwo": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "authCode",
+   "mobile",
+   "password"
+  ]
+ },
+ "/api/car/getControlStatus": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/car/data": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.carList",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer",
+   "micro.cn.com.uni.sentinelMode",
+   "micro.cn.com.uni.sentinelModeV2"
+  ],
+  "count": 10,
+  "params": [
+   "carId",
+   "keys",
+   "query",
+   "type"
+  ]
+ },
+ "/api/car/control": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/control/execute": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/api/car/getControlInfo": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/api/car/getControlInfoByTaskId": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/user/unbindCar": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.carList",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 7,
+  "params": []
+ },
+ "/appserver/api/user/updatePhone": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "checkNum",
+   "newPhoneNum",
+   "password",
+   "toast"
+  ]
+ },
+ "/appserver/api/device/unbind": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "authCode",
+   "carId",
+   "phone",
+   "tuid"
+  ]
+ },
+ "/appserver/api/car/setPin": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "authCode",
+   "carId",
+   "password",
+   "pin",
+   "type"
+  ]
+ },
+ "/app2/api/control/set-pin": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.carList",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 7,
+  "params": [
+   "authCode",
+   "carId",
+   "pin",
+   "usage"
+  ]
+ },
+ "/app2/api/control/change-pin": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "authCode",
+   "carId",
+   "newPin",
+   "pin"
+  ]
+ },
+ "/appserver/api/user/updatePasswordBytoken": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "newPassword",
+   "password"
+  ]
+ },
+ "/api/user/mobileLogin": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/api/user/logout": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "token"
+  ]
+ },
+ "/app2/api/bluetooth/auth_code": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/bluetooth/check_code": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "appserver/api/cardata/getAllCarPreSettingOptions": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "carId"
+  ]
+ },
+ "appserver/api/user/renewalToken": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "token"
+  ]
+ },
+ "appserver/api/cardata/setAllCarPreSettingOptions": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/v2/control/preset": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/sms/getImageCode": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 12,
+  "params": [
+   "ErrorAutoProjectile"
+  ]
+ },
+ "/app/api/1.0/server/host?loginName=": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "ErrorAutoProjectile",
+   "loading",
+   "toast"
+  ]
+ },
+ "/appserver/api/im/userAdd": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/user/checkPhone": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "loading",
+   "mobile",
+   "toast"
+  ]
+ },
+ "/app2/api/car/share/checkPhone": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/user/createStepOne": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "authCode",
+   "mobile"
+  ]
+ },
+ "/appserver/api/user/createStepTwoSecret": {
+  "methods": [
+   "?"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/user/findPasswordStepOne": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "authCode",
+   "mobile"
+  ]
+ },
+ "/appserver/api/user/findPasswordStepTwoSecret": {
+  "methods": [
+   "?"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/sms/sendVerifyCodeWithImage": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "ErrorAutoProjectile",
+   "imageCode",
+   "imageId",
+   "mobile",
+   "usage"
+  ]
+ },
+ "/appserver/api/oauth/wt/getBindStaus": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer",
+   "micro.cn.com.uni.tencentCar"
+  ],
+  "count": 7,
+  "params": [
+   "ErrorAutoProjectile",
+   "appCode",
+   "toast",
+   "token"
+  ]
+ },
+ "/oauth/api/tencent_aic/confirmLogin": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer",
+   "micro.cn.com.uni.tencentCar"
+  ],
+  "count": 7,
+  "params": [
+   "ErrorAutoProjectile",
+   "appCode",
+   "qrcodeId",
+   "toast",
+   "token"
+  ]
+ },
+ "/api/user/create": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "authcode",
+   "imgPath",
+   "mobile",
+   "password",
+   "username"
+  ]
+ },
+ "/appserver/api/user/findPassword": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "ErrorAutoProjectile",
+   "authCode",
+   "password",
+   "phone"
+  ]
+ },
+ "/appserver/api/carcheck/getAllCheckItem": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "ErrorAutoProjectile",
+   "carId",
+   "loading"
+  ]
+ },
+ "/appserver/api/carcheck/getCheckResult": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "carId",
+   "loading"
+  ]
+ },
+ "/dg/app/api/check/result": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "carId",
+   "loading"
+  ]
+ },
+ "/appserver/api/config/getBaseConfig": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/v3/user/cars-by-brand-codes": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.carList",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.cubeScenePro",
+   "micro.cn.com.uni.drivingTrack",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 19,
+  "params": [
+   "ErrorAutoProjectile",
+   "brandCode",
+   "brandCodes",
+   "enKeyId",
+   "loading",
+   "password",
+   "phone",
+   "refreshToken",
+   "toast"
+  ]
+ },
+ "/app2/api/user/cars": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "app2/api/resource/list": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "carId",
+   "loading",
+   "pubCode",
+   "toast"
+  ]
+ },
+ "/appserver/api/rank/getRankList": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "loading"
+  ]
+ },
+ "/appserver/api/free/getTopUser": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "loading"
+  ]
+ },
+ "/appserver/api/index/getCarData": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "ErrorAutoProjectile",
+   "carId",
+   "loading"
+  ]
+ },
+ "/appserver/api/information/getUnReadInfoNumber": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "actionType",
+   "carId",
+   "loading"
+  ]
+ },
+ "/appserver/api/cardata/getCarLocation": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "ErrorAutoProjectile",
+   "carId",
+   "loading",
+   "mapType",
+   "toast"
+  ]
+ },
+ "/app2/api/car/location": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "ErrorAutoProjectile",
+   "carId",
+   "loading",
+   "mapType",
+   "toast"
+  ]
+ },
+ "/appserver/api/car/sendActiveSMS": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "carId",
+   "loading"
+  ]
+ },
+ "/appserver/api/user/getBindCarList": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "ErrorAutoProjectile",
+   "loading",
+   "toast"
+  ]
+ },
+ "/appserver/api/car/addDemoCar": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "loading"
+  ]
+ },
+ "/appserver/api/user/checkCar": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/v2/real-name-auth/check-car": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/car/detail": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/device/getDeviceListByCarId": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "ErrorAutoProjectile",
+   "carId"
+  ]
+ },
+ "/appserver/api/device/getDeviceListByCarIdWithHu": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "ErrorAutoProjectile",
+   "carId"
+  ]
+ },
+ "/appserver/api/device/getDeviceInfoByVin": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "deviceType",
+   "loading",
+   "toast",
+   "vin"
+  ]
+ },
+ "/api/device/getTboxUpdatePackage": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/api/device/getUpdatePackage": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "ErrorAutoProjectile",
+   "deviceType",
+   "loading",
+   "toast",
+   "tuid"
+  ]
+ },
+ "/api/device/tboxUpdatePackageDownload": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "ErrorAutoProjectile",
+   "taskId"
+  ]
+ },
+ "/api/device/tboxUpdatePackageInstall": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "ErrorAutoProjectile",
+   "taskId",
+   "toast"
+  ]
+ },
+ "/api/device/updatePackageInstall": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "ErrorAutoProjectile",
+   "taskId",
+   "toast"
+  ]
+ },
+ "/appserver/api/insurance/getList": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.carList",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 7,
+  "params": []
+ },
+ "/app2/api/car/update": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.carList",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 19,
+  "params": [
+   "carId",
+   "insuranceCompany",
+   "insurancePhone"
+  ]
+ },
+ "/appserver/api/maintenance/delete": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "maintenanceId"
+  ]
+ },
+ "/appserver/api/car/findPin": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "authCode",
+   "carId",
+   "cerCode",
+   "cerType"
+  ]
+ },
+ "/appserver/api/device/getTerminalWifiSetting": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "carId",
+   "toast"
+  ]
+ },
+ "/appserver/api/device/getEnCodeTerminalWifiSetting": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "carId",
+   "toast"
+  ]
+ },
+ "/app2/api/v2/control/wifi-setting": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "carId",
+   "toast"
+  ]
+ },
+ "/appserver/AI/getTucaoContentType": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "ErrorAutoProjectile"
+  ]
+ },
+ "/api/user/tucaoIsExsit": {
+  "methods": [
+   "?"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/api/user/getUserTucaoAll": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/api/user/tucaoReply": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/api/user/getReplyStatus": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/api/user/tucao": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/destination/create": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/destination/weChatShared": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "ErrorAutoProjectile",
+   "destId",
+   "friendId",
+   "toast"
+  ]
+ },
+ "/app2/api/mall/order-cancel": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer",
+   "micro.cn.com.uni.ushare"
+  ],
+  "count": 7,
+  "params": [
+   "carId",
+   "car_id",
+   "orderId",
+   "order_id",
+   "userId"
+  ]
+ },
+ "/appserver/api/huservice/purchaseGoods": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer",
+   "micro.cn.com.uni.ushare"
+  ],
+  "count": 7,
+  "params": [
+   "carId",
+   "point",
+   "productId",
+   "vin"
+  ]
+ },
+ "/appserver/api/huservice/queryPointBalance": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "carId",
+   "dealer",
+   "productId",
+   "toast"
+  ]
+ },
+ "/appserver/api/huservice/deleteOrder": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer",
+   "micro.cn.com.uni.ushare"
+  ],
+  "count": 7,
+  "params": [
+   "carId",
+   "orderId",
+   "toast",
+   "userId"
+  ]
+ },
+ "/app2/api/shop/get-pay-message": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.newUshare",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer",
+   "micro.cn.com.uni.serviceMall",
+   "micro.cn.com.uni.skinShop",
+   "micro.cn.com.uni.ushare"
+  ],
+  "count": 11,
+  "params": [
+   "app_code",
+   "carId",
+   "commercial_id",
+   "currentPage",
+   "cycle_pay_agreement_id",
+   "goodsId",
+   "orderId",
+   "pageSize",
+   "salesChannelCode",
+   "user_id"
+  ]
+ },
+ "/appserver/api/huservice/orderDetails": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "carId",
+   "orderId",
+   "toast"
+  ]
+ },
+ "/app2/api/mall/digital/orders/detail": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer",
+   "micro.cn.com.uni.ushare"
+  ],
+  "count": 7,
+  "params": [
+   "carId",
+   "orderId",
+   "point",
+   "productId",
+   "toast",
+   "vin"
+  ]
+ },
+ "/app2/api/shop/order-detail": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.newUshare",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer",
+   "micro.cn.com.uni.serviceMall",
+   "micro.cn.com.uni.skinShop"
+  ],
+  "count": 10,
+  "params": [
+   "carId",
+   "currentPage",
+   "goodsId",
+   "orderId",
+   "pageSize",
+   "toast",
+   "userId"
+  ]
+ },
+ "/app2/api/car/manual": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "ErrorAutoProjectile",
+   "loading",
+   "toast"
+  ]
+ },
+ "/appserver/api/manual/getMyManualNew": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "ErrorAutoProjectile",
+   "loading",
+   "toast"
+  ]
+ },
+ "/appserver/api/manual/getAllManualNew": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "ErrorAutoProjectile",
+   "toast"
+  ]
+ },
+ "/app2/api/mall/digital/balance/app": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "ErrorAutoProjectile",
+   "carId",
+   "loading",
+   "toast"
+  ]
+ },
+ "/appserver/api/violation/getCarWarn": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "cityid",
+   "enginenumber",
+   "framenumber",
+   "platenum"
+  ]
+ },
+ "/appserver/api/violation/getCityList": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/violation/getCarWarnByAuth": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "authcode",
+   "carid",
+   "cityid"
+  ]
+ },
+ "/appserver/api/cardata/getRankPercentByMileage": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "ErrorAutoProjectile",
+   "histroyDate",
+   "mileage"
+  ]
+ },
+ "/appserver/api/share/createShare": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "ErrorAutoProjectile",
+   "carId",
+   "histroyDate",
+   "routerPermittion"
+  ]
+ },
+ "/appserver/api/carDriveInfoCount/geCarDriveInfoByUser": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "ErrorAutoProjectile",
+   "carId"
+  ]
+ },
+ "/appserver/api/car/checkPin": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "ErrorAutoProjectile",
+   "carId",
+   "toast"
+  ]
+ },
+ "/api/device/getOtaUpgradeProcess": {
+  "methods": [
+   "?"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/api/car/controlAuth": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/control/auth": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/carDriveInfoCount/setDrivingHistroyCloseWithPin": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/user/deleteBindCarList": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/jd/activeAndBindDevice": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/fence/setFenceNew": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 18,
+  "params": [
+   "ErrorAutoProjectile",
+   "carId",
+   "fenceId",
+   "fenceName"
+  ]
+ },
+ "/app2/api/realname/bind": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/v2/real-name-auth/bind": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "loading",
+   "toast"
+  ]
+ },
+ "/app2/api/v2/real-name-auth/supplement-real-name": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "loading",
+   "toast"
+  ]
+ },
+ "/app2/api/v2/real-name-auth/get-supplement-status": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/security/key": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.carList",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 7,
+  "params": [
+   "carId",
+   "pin"
+  ]
+ },
+ "/appserver/api/carSeries/getRootCarSeries": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/carSeries/getCarSeriesByParentsId": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/fence/getFencelist": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "ErrorAutoProjectile",
+   "carId"
+  ]
+ },
+ "/appserver/api/fence/cancelFenceNew": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "ErrorAutoProjectile",
+   "carId",
+   "fenceId"
+  ]
+ },
+ "/appserver/api/carSeries/getFileSource": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/car/getOilTypeList": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.carList",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 7,
+  "params": []
+ },
+ "/appserver/api/appShare/create": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/car/getFreeProduct": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/actives/isInvolevdActivity": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "ErrorAutoProjectile",
+   "activityId",
+   "carId",
+   "loading",
+   "toast"
+  ]
+ },
+ "appserver/api/help/list": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "appserver/api/file/getMediaFilesByUserIdAndCarId": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "appserver/api/file/getMediaFilesByTaskId": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "appserver/api/file/removeFileByRecordIds": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/appResource/get3dCarResource": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "appserver/api/weather/getWeather": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/ota/api/clients/apk/info": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/ota/api/clients/apk/versionFeature": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/ota/api/clients/apps/download": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/ota/api/clients/apps/validate": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/ota/api/clients/apps/modules": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/ota/api/clients/modules/download": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/wiki/uc/api/block": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/wiki/uc/api/admin/collection/list": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/ad/": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/wiki/uc/api/thread/view": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer",
+   "micro.cn.com.uni.securityGuard"
+  ],
+  "count": 7,
+  "params": []
+ },
+ "/appserver/AI/getAnswer": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/AI/getHotQuestion": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "appserver/api/intelligence/getAppLnkByCarId": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/intelligence/getAnswerNew": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/intelligence/xiaoanHomePageCollocation": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/intelligence/getIncallData": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/intelligence/getEvaluation": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/intelligence/getNoAnswer": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/api/car/shareDigitaKey": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/appResource/getExchangeCodeAllowance": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/ota/clients/getRemoteUpgradeList": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/ota/clients/getOrderUpgrade": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/ota/clients/orderUpgrade": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 12,
+  "params": []
+ },
+ "/appserver/api/ota/clients/immediateInstall": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/ota/clients/cancelOrderUpgrade": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/ota/clients/editOrderUpgradeTime": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/api/car/wakeupTu": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/api/car/getRemainWakeupTimes": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/ota/clients/getLatestOrderHistoryRecord": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/ota/clients/getUpgradeInfo": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "loading",
+   "toast"
+  ]
+ },
+ "/appserver/api/car/isCorrectPin": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/oauth/token": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "client_id",
+   "client_secret",
+   "grant_type"
+  ]
+ },
+ "/open/api/v2/car/control/notify_nav": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/third/getBindingStatus": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/third/thirdAcountUnbind": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/appLog/recordAppLogWithToken": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/device/check": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/device/upload": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/qp/star": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/cac/api/v1/oauth2/refresh_token?client_id=bce34639784c4b159e7ebeda9a5d13bb&refresh_token=": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/api/user/getFaceIdRegisterList": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/api/user/faceIdDelete": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/car/users": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/v2/car/users": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.carList",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 7,
+  "params": [
+   "carId",
+   "type"
+  ]
+ },
+ "/app2/api/car/removeUser": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.carList",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 7,
+  "params": [
+   "all",
+   "carId",
+   "sharedPermId"
+  ]
+ },
+ "/app2/api/car/checkUser": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/car/authUser": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/v2/car/authCar": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.carList",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 7,
+  "params": [
+   "carId"
+  ]
+ },
+ "/app2/api/car/perms": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/car/revoke": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.carList",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 7,
+  "params": [
+   "carId",
+   "sharePermId",
+   "sharedPermId"
+  ]
+ },
+ "/app2/api/car/sharerInfo": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/v2/car/getSharerInfo": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.carList",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 7,
+  "params": [
+   "carId",
+   "sharedPermId"
+  ]
+ },
+ "/app2/api/v2/car/perms": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.carList",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 7,
+  "params": [
+   "carId",
+   "sharedPermId"
+  ]
+ },
+ "/app2/api/car/share/func": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/v2/car/share/func": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/car/func": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app-apigw/fmto/api/v3.1/maintain/manual": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app-apigw/fmto/api/v3.1/maintain/check": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.maintainNew",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 7,
+  "params": [
+   "itemCode",
+   "vin"
+  ]
+ },
+ "/mt/uc/api/trade/dealer/list": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.maintainNew",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 7,
+  "params": [
+   "appVersion",
+   "carId"
+  ]
+ },
+ "/mt/uc/api/trade/time": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/mt/uc/api/trade/date": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/mt/uc/api/trade/list": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/mt/uc/api/trade/dealer/adviser": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/mt/uc/api/trade/lock": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/mt/uc/api/trade/order": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/mt/uc/api/trade/order/detail": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/mt/uc/api/trade/order/cancel": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/mt/uc/api/trade/order/list": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/appserver/api/dealer/getCities": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.maintainNew",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 7,
+  "params": []
+ },
+ "/appserver/api/cardata/historyTrackDetail": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/dg/app/api/check/pressure-health": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/control/reset-pin": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.carList",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 7,
+  "params": []
+ },
+ "/app2/api/control/check-pin": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.carList",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 7,
+  "params": [
+   "carId",
+   "pin",
+   "usage"
+  ]
+ },
+ "/app2/api/control/createPinVerifyCode": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/mall/getPayInfo": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/mall/agent-list": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/wiki/uc/api/block?name=protocol": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "toast"
+  ]
+ },
+ "/wiki/uc/api/thread/view?tid=": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": [
+   "toast"
+  ]
+ },
+ "/app2/api/v2/script/mylist": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/v2/script/add": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.cubeScenePro",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 17,
+  "params": [
+   "carId"
+  ]
+ },
+ "/app2/api/v2/script/edit": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.cubeScenePro",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 17,
+  "params": [
+   "carId"
+  ]
+ },
+ "/app2/api/v2/script/addorupdate": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 7,
+  "params": []
+ },
+ "/app2/api/v2/script/capacity": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.cubeScenePro",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 17,
+  "params": [
+   "carId"
+  ]
+ },
+ "/app2/api/v2/script/enable": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 7,
+  "params": []
+ },
+ "/app2/api/v2/script/del": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 7,
+  "params": []
+ },
+ "/app2/api/v2/script/orderby": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 7,
+  "params": []
+ },
+ "/app2/api/v2/script/params": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 7,
+  "params": []
+ },
+ "/app2/api/v2/script/get-describe-model": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 7,
+  "params": []
+ },
+ "/app2/api/v2/script/update-description": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 7,
+  "params": []
+ },
+ "/app2/api/protocol/query-empower-info": {
+  "methods": [
+   "?"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 12,
+  "params": []
+ },
+ "/app2/api/file/download": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cloudCar",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer",
+   "micro.cn.com.uni.remotePhoto"
+  ],
+  "count": 8,
+  "params": []
+ },
+ "/app2/api/resource/list": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.carList",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 8,
+  "params": [
+   "brandCodes",
+   "carId",
+   "pubCode"
+  ]
+ },
+ "/app2/api/store-lottery/whether-add-times": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/store-lottery/event-list": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/store-lottery/get-detail": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/store-lottery/award-list": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/store-lottery/award-record": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/store-lottery/event-award-record": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/store-lottery/surplus-times": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app2/api/store-lottery/draw": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/api/v2/car/get-detail-by-vin": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 6,
+  "params": []
+ },
+ "/app-apigw/vot-api-server/api/product/getProtocolTypeByCarId": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.carList",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer"
+  ],
+  "count": 7,
+  "params": []
+ },
+ "/app-apigw/vot-connect-conf-center/api/device/appGetCarConfFunc": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA",
+   "micro.cn.com.uni.carList",
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.keDaKey",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.remoteAnswer",
+   "micro.cn.com.uni.remotePhoto"
+  ],
+  "count": 9,
+  "params": [
+   "carId",
+   "keys"
+  ]
+ },
+ "/app2/api/v2/real-name-auth/get-live-type?token=": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication"
+  ],
+  "count": 2,
+  "params": []
+ },
+ "/app2/api/v2/real-name-auth/get-live-result": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication"
+  ],
+  "count": 2,
+  "params": []
+ },
+ "/app2/api/v2/real-name-auth/get-text": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication"
+  ],
+  "count": 2,
+  "params": []
+ },
+ "/app2/api/file/get-upload-url": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication"
+  ],
+  "count": 2,
+  "params": []
+ },
+ "/app2/api/v2/real-name-auth/get-supplement-cert-info": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication"
+  ],
+  "count": 2,
+  "params": []
+ },
+ "/app2/api/v2/real-name-auth/check-ticket": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication"
+  ],
+  "count": 2,
+  "params": [
+   "istoken"
+  ]
+ },
+ "/app2/api/v2/real-name-auth/get-supplement-list": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carList"
+  ],
+  "count": 3,
+  "params": []
+ },
+ "/app2/api/ocr/recognizeGeneralInvoice": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication"
+  ],
+  "count": 2,
+  "params": [
+   "ErrorAutoProjectile",
+   "fileName",
+   "path",
+   "toast"
+  ]
+ },
+ "/app2/api/v2/real-name-auth/unbind-second-car": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.authentication"
+  ],
+  "count": 2,
+  "params": []
+ },
+ "/app2/api/v3/user/cars-by-brand-codes-paged": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ],
+  "count": 1,
+  "params": [
+   "brandCodes"
+  ]
+ },
+ "/app2/api/v3/optimized/user/cars-search": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ],
+  "count": 1,
+  "params": [
+   "brandCodes",
+   "carId",
+   "pubCode"
+  ]
+ },
+ "/app2/api/v3/car/share/limit": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ],
+  "count": 1,
+  "params": [
+   "all",
+   "carId",
+   "sharedPermId"
+  ]
+ },
+ "app2/api/v2/car/users-history": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ],
+  "count": 1,
+  "params": [
+   "all",
+   "carId",
+   "sharePermId",
+   "sharedPermId"
+  ]
+ },
+ "/app2/api/v2/car/delete-history-by-id": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ],
+  "count": 1,
+  "params": [
+   "carId",
+   "sharePermId"
+  ]
+ },
+ "/app2/api/v3/car/auth-car": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ],
+  "count": 1,
+  "params": [
+   "carId"
+  ]
+ },
+ "/app2/api/v3/car/share/func": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ],
+  "count": 1,
+  "params": [
+   "carId"
+  ]
+ },
+ "/app-apigw/vot-vrtm-car-condition/api/car/condition/latest/get": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carList",
+   "micro.cn.com.uni.oneButtonStartCreate",
+   "micro.cn.com.uni.sentinelMode",
+   "micro.cn.com.uni.sentinelModeV2"
+  ],
+  "count": 4,
+  "params": [
+   "carId",
+   "keys",
+   "query",
+   "type"
+  ]
+ },
+ "/app2/api/v3/control/change-pin": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ],
+  "count": 1,
+  "params": [
+   "usage"
+  ]
+ },
+ "/app2/api/v2/pin/update-pin-set": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app2/api/v2/pin/get-pin-set": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ],
+  "count": 1,
+  "params": [
+   "carId",
+   "mobile",
+   "usage"
+  ]
+ },
+ "/app2/api/v5/control/set-pin-expiration": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ],
+  "count": 1,
+  "params": [
+   "carId"
+  ]
+ },
+ "/app2/api/v5/control/get-pin-expiration": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/appserver/api/carDriveInfoCount/setDrivingHistroyClose": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ],
+  "count": 1,
+  "params": [
+   "vin"
+  ]
+ },
+ "/driverCenter/etc/app/api/queryEtcShowFlag": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ],
+  "count": 1,
+  "params": [
+   "vin"
+  ]
+ },
+ "/driverCenter/etc/app/api/queryEtcStatus": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ],
+  "count": 1,
+  "params": [
+   "cmdType",
+   "userToken",
+   "vin"
+  ]
+ },
+ "/openService/oscarcontrol/car/api/car-condition-map/query": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ],
+  "count": 1,
+  "params": [
+   "cmdType",
+   "userToken",
+   "vin"
+  ]
+ },
+ "/openService/oscarcontrol/car/api/V2/carControl": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/openService/oscarcontrol/car/api/V2/getTaskIdResult": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app2/api/user/info/by-mobile": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ],
+  "count": 1,
+  "params": [
+   "carId",
+   "mobile"
+  ]
+ },
+ "/app2/api/ota/get-upgrade-detail": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carList",
+   "micro.cn.com.uni.remoteUpgrade"
+  ],
+  "count": 2,
+  "params": [
+   "carId",
+   "mobile"
+  ]
+ },
+ "/appserver/api/information/getAllLatestInfo": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carMessage"
+  ],
+  "count": 1,
+  "params": [
+   "actionType",
+   "endTime",
+   "infoTypeFullPath",
+   "startTime"
+  ]
+ },
+ "/appserver/api/information/updateReadStatusByTime": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carMessage"
+  ],
+  "count": 1,
+  "params": [
+   "actionType",
+   "endTime",
+   "infoTypeFullPath",
+   "startTime"
+  ]
+ },
+ "/appserver/api/information/pageReceiverInfo": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carMessage"
+  ],
+  "count": 1,
+  "params": [
+   "actionType",
+   "endTime",
+   "infoTypeFullPath",
+   "limit",
+   "page",
+   "startTime",
+   "trackIds",
+   "trunkFullPath"
+  ]
+ },
+ "/appserver/api/information/deleteInfoByTrackIds": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carMessage"
+  ],
+  "count": 1,
+  "params": [
+   "actionType",
+   "endTime",
+   "infoTrackId",
+   "limit",
+   "page",
+   "readStatus",
+   "startTime",
+   "trackIds",
+   "trunkFullPath"
+  ]
+ },
+ "/appserver/api/information/updateInformationStatus": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carMessage"
+  ],
+  "count": 1,
+  "params": [
+   "actionType",
+   "endTime",
+   "infoTrackId",
+   "infoTypeFullPath",
+   "readStatus",
+   "startTime",
+   "trackIds"
+  ]
+ },
+ "/appserver/api/information/deleteInfoByTime": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carMessage"
+  ],
+  "count": 1,
+  "params": [
+   "actionType",
+   "endTime",
+   "infoTrackId",
+   "infoTypeFullPath",
+   "logId",
+   "readStatus",
+   "startTime"
+  ]
+ },
+ "/app2/api/car-report/car-report-day": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carReport",
+   "micro.cn.com.uni.carReportV2"
+  ],
+  "count": 2,
+  "params": []
+ },
+ "/app2/api/car-report/car-energy-trend": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carReport",
+   "micro.cn.com.uni.carReportV2"
+  ],
+  "count": 2,
+  "params": []
+ },
+ "/app2/api/car-report/car-report-month": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carReport"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app2/api/car-report/get-status": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carReport",
+   "micro.cn.com.uni.carReportV2"
+  ],
+  "count": 2,
+  "params": []
+ },
+ "/app2/api/car-report/getCarUseReportMonth": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carReportV2"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app2/api/car-report/mileage-rank-my": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carReportV2"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app2/api/car-report/mileage-rank-list": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carReportV2"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app2/api/car-report/mileage-rank-like": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.carReportV2"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/dg/app/api/check/list": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.cartestNew"
+  ],
+  "count": 1,
+  "params": [
+   "carId",
+   "checkId"
+  ]
+ },
+ "/dg/app/api/check/details": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.cartestNew"
+  ],
+  "count": 1,
+  "params": [
+   "carId",
+   "checkId"
+  ]
+ },
+ "/app2/api/file/info": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.cloudCar"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app2/api/file/cloud": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.cloudCar",
+   "micro.cn.com.uni.remotePhoto"
+  ],
+  "count": 2,
+  "params": []
+ },
+ "/app2/api/file/delete": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.cloudCar",
+   "micro.cn.com.uni.remotePhoto"
+  ],
+  "count": 2,
+  "params": []
+ },
+ "/app2/api/file/register": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.cloudCar"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app-apigw/vot-api-server/api/v1/logHistory/cmdLogPage": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.controlHistory"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app2/api/resource/detail": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.cubeScene"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app2/api/v2/script/myList": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.cubeScenePro"
+  ],
+  "count": 11,
+  "params": [
+   "carId"
+  ]
+ },
+ "/app2/api/v2/script/addOrUpdate": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.cubeScene"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app2/api/v2/script/order": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.cubeScenePro"
+  ],
+  "count": 11,
+  "params": [
+   "carId"
+  ]
+ },
+ "/app2/api/v2/script/updateDescription": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.cubeScene"
+  ],
+  "count": 2,
+  "params": []
+ },
+ "/app2/api/v2/script/cmd/tree": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.cubeScenePro"
+  ],
+  "count": 11,
+  "params": [
+   "carId"
+  ]
+ },
+ "/app2/api/v2/script/event/tree": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.cubeScenePro"
+  ],
+  "count": 11,
+  "params": [
+   "carId"
+  ]
+ },
+ "/app2/api/v2/script/properties/dynamic/tree": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.cubeScenePro"
+  ],
+  "count": 11,
+  "params": [
+   "carId"
+  ]
+ },
+ "/app2/api/v2/script-card/updateResp": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.cubeScene"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app2/api/v2/script/updateCheck": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.cubeScene"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app2/api/v2/script/updateResp": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.cubeScene"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app2/api/user/login/code": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.cubeScenePro",
+   "micro.cn.com.uni.drivingTrack"
+  ],
+  "count": 12,
+  "params": [
+   "mobile"
+  ]
+ },
+ "/app2/api/oauth2login/token/stageOne": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.cubeScenePro",
+   "micro.cn.com.uni.drivingTrack"
+  ],
+  "count": 12,
+  "params": [
+   "enKeyId",
+   "mobile",
+   "password",
+   "phone",
+   "refreshToken"
+  ]
+ },
+ "/appauth/api/v2/user/sercret-login-solid": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.cubeScenePro",
+   "micro.cn.com.uni.drivingTrack"
+  ],
+  "count": 12,
+  "params": [
+   "carId",
+   "enKeyId",
+   "mobile",
+   "password",
+   "phone",
+   "refreshToken"
+  ]
+ },
+ "/app2/api/v2/script/specialList": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.cubeScenePro"
+  ],
+  "count": 10,
+  "params": []
+ },
+ "/app2/api/v2/script/sysList": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.cubeScenePro"
+  ],
+  "count": 10,
+  "params": []
+ },
+ "/app2/api/v2/script/copyFromSys": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.cubeScenePro"
+  ],
+  "count": 10,
+  "params": [
+   "carId"
+  ]
+ },
+ "/app2/api/v2/script/batchDel": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.cubeScenePro"
+  ],
+  "count": 10,
+  "params": [
+   "carId"
+  ]
+ },
+ "/app2/api/v2/script/setAuto": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.cubeScenePro"
+  ],
+  "count": 10,
+  "params": []
+ },
+ "/app2/api/trajectory/status": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.drivingTrack"
+  ],
+  "count": 2,
+  "params": [
+   "carId",
+   "enKeyId",
+   "password",
+   "phone",
+   "refreshToken"
+  ]
+ },
+ "/app2/api/trajectory/enable": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.drivingTrack"
+  ],
+  "count": 2,
+  "params": [
+   "carId",
+   "coordType",
+   "id"
+  ]
+ },
+ "/app2/api/trajectory/detail": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.drivingTrack"
+  ],
+  "count": 2,
+  "params": [
+   "carId",
+   "coordType",
+   "endTime",
+   "id",
+   "startTime"
+  ]
+ },
+ "/app2/api/trajectory/list": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.drivingTrack"
+  ],
+  "count": 2,
+  "params": [
+   "carId",
+   "coordType",
+   "endDate",
+   "endTime",
+   "id",
+   "startDate",
+   "startTime"
+  ]
+ },
+ "/app2/api/trajectory/range-by-date": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.drivingTrack"
+  ],
+  "count": 2,
+  "params": [
+   "carId",
+   "endDate",
+   "endTime",
+   "id",
+   "startDate",
+   "startTime"
+  ]
+ },
+ "/app2/api/trajectory/delete": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.drivingTrack"
+  ],
+  "count": 2,
+  "params": [
+   "carId",
+   "endDate",
+   "id",
+   "protocolCode",
+   "sourceName",
+   "startDate"
+  ]
+ },
+ "/app-apigw/content-api/api/v1/protocol/query-protocol-empower-info": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.drivingTrack",
+   "micro.cn.com.uni.newUshare",
+   "micro.cn.com.uni.serviceMall"
+  ],
+  "count": 4,
+  "params": [
+   "carId",
+   "cycle_pay_agreement_id",
+   "endDate",
+   "id",
+   "protocolCode",
+   "sourceName",
+   "startDate",
+   "user_id"
+  ]
+ },
+ "/app2/api/trajectory/drive-experience": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.drivingTrack"
+  ],
+  "count": 2,
+  "params": [
+   "carId"
+  ]
+ },
+ "/app2/api/rear-bluetooth/bind-bluetooth-key": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.keDaKey"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/mt/uc/api/maintenance/next": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.maintainNew"
+  ],
+  "count": 1,
+  "params": [
+   "appVersion",
+   "carId"
+  ]
+ },
+ "/app-apigw/fmto/api/v3.1/maintain/app/carConfig": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.maintainNew"
+  ],
+  "count": 1,
+  "params": [
+   "appVersion",
+   "carId",
+   "vin"
+  ]
+ },
+ "/app-apigw/fmto/api/v3.1/maintain/item": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.maintainNew"
+  ],
+  "count": 1,
+  "params": [
+   "itemCode",
+   "vin"
+  ]
+ },
+ "/mt/uc/api/maintenance/history": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.maintainNew"
+  ],
+  "count": 1,
+  "params": [
+   "carId",
+   "currentPage",
+   "pageSize",
+   "vin",
+   "xGlobalId"
+  ]
+ },
+ "/mt/uc/api/maintenance/delete": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.maintainNew"
+  ],
+  "count": 1,
+  "params": [
+   "appVersion",
+   "carId",
+   "currentPage",
+   "historyId",
+   "pageSize",
+   "xGlobalId"
+  ]
+ },
+ "/mt/uc/api/maintenance/selectInitItem": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.maintainNew"
+  ],
+  "count": 1,
+  "params": [
+   "appVersion",
+   "carId",
+   "historyId"
+  ]
+ },
+ "/app-apigw/fmto/api/v3.1/maintain/records/create": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.maintainNew"
+  ],
+  "count": 1,
+  "params": [
+   "appVersion",
+   "carId",
+   "token",
+   "vin"
+  ]
+ },
+ "/app-apigw/fmto/api/v3.1/maintain/records/update": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.maintainNew"
+  ],
+  "count": 1,
+  "params": [
+   "appVersion",
+   "carId",
+   "token",
+   "vin"
+  ]
+ },
+ "/app-apigw/shop/api/v1/app/rights/carrier-data/balance-list": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.newUshare",
+   "micro.cn.com.uni.serviceMall"
+  ],
+  "count": 2,
+  "params": [
+   "carId",
+   "car_id"
+  ]
+ },
+ "/app2/api/shop/query-goods-list": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.newUshare",
+   "micro.cn.com.uni.serviceMall",
+   "micro.cn.com.uni.skinShop"
+  ],
+  "count": 4,
+  "params": [
+   "advLocationCode",
+   "appCode",
+   "carId",
+   "car_id",
+   "labelCode",
+   "labelType"
+  ]
+ },
+ "/app-apigw/shop/api/v1/app/pay/cycle-pay/query-agreement-list": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.newUshare"
+  ],
+  "count": 1,
+  "params": [
+   "carId"
+  ]
+ },
+ "/app-apigw/shop/api/v1/app/pay/cycle-pay/un-agreement-apply": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.newUshare"
+  ],
+  "count": 1,
+  "params": [
+   "car_id",
+   "page_num",
+   "page_size",
+   "user_id"
+  ]
+ },
+ "/app2/api/shop/list": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.newUshare",
+   "micro.cn.com.uni.serviceMall"
+  ],
+  "count": 2,
+  "params": [
+   "carId",
+   "car_id",
+   "channelCode",
+   "channelName",
+   "currentPage",
+   "pageSize",
+   "salesChannelCode"
+  ]
+ },
+ "/app2/api/shop/order-search": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.newUshare",
+   "micro.cn.com.uni.serviceMall"
+  ],
+  "count": 2,
+  "params": [
+   "carId",
+   "channelCode",
+   "channelName",
+   "currentPage",
+   "pageSize"
+  ]
+ },
+ "/app2/api/shop/order-delete": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.newUshare",
+   "micro.cn.com.uni.serviceMall"
+  ],
+  "count": 2,
+  "params": [
+   "carId",
+   "orderId",
+   "reason",
+   "userId"
+  ]
+ },
+ "/app2/api/shop/order-cancel": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.newUshare",
+   "micro.cn.com.uni.serviceMall"
+  ],
+  "count": 2,
+  "params": [
+   "carId",
+   "currentPage",
+   "goodsId",
+   "orderId",
+   "pageSize",
+   "reason",
+   "userId"
+  ]
+ },
+ "/app2/api/shop/query-goods-detail": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.newUshare",
+   "micro.cn.com.uni.serviceMall",
+   "micro.cn.com.uni.skinShop"
+  ],
+  "count": 4,
+  "params": [
+   "carId",
+   "goodsId",
+   "orderId",
+   "reason",
+   "salesChannelCode"
+  ]
+ },
+ "/app2/api/shop/order-place": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.newUshare",
+   "micro.cn.com.uni.serviceMall",
+   "micro.cn.com.uni.skinShop"
+  ],
+  "count": 4,
+  "params": [
+   "carId",
+   "goodsId",
+   "orderId",
+   "salesChannelCode"
+  ]
+ },
+ "/app-apigw/shop/api/v1/app/pay/query-pay-method-by-commercial": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.newUshare",
+   "micro.cn.com.uni.serviceMall"
+  ],
+  "count": 2,
+  "params": [
+   "app_code",
+   "carId",
+   "commercial_id",
+   "redeemCode"
+  ]
+ },
+ "/app-apigw/shop/api/v1/app/pay/cycle-pay/check-agreement-condition": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.newUshare",
+   "micro.cn.com.uni.serviceMall"
+  ],
+  "count": 2,
+  "params": []
+ },
+ "/app-apigw/shop/api/v1/app/pay/cycle-pay/agreement-apply": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.newUshare",
+   "micro.cn.com.uni.serviceMall"
+  ],
+  "count": 2,
+  "params": [
+   "app_code",
+   "commercial_id"
+  ]
+ },
+ "/app-apigw/shop/api/v1/app/pay/cycle-pay/query-agreement-detail": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.newUshare",
+   "micro.cn.com.uni.serviceMall"
+  ],
+  "count": 2,
+  "params": [
+   "cycle_pay_agreement_id",
+   "user_id"
+  ]
+ },
+ "/app2/api/smart-trip/list": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.oneButtonStart",
+   "micro.cn.com.uni.oneButtonStartCreate"
+  ],
+  "count": 2,
+  "params": [
+   "carId",
+   "loading",
+   "toast"
+  ]
+ },
+ "/app-apigw/orchestrate/api/smart-trip/vehicle/v1.0/list": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.oneButtonStart"
+  ],
+  "count": 1,
+  "params": [
+   "carId",
+   "loading"
+  ]
+ },
+ "/app2/api/smart-trip/execute/status": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.oneButtonStart",
+   "micro.cn.com.uni.oneButtonStartCreate"
+  ],
+  "count": 2,
+  "params": [
+   "carId",
+   "taskId"
+  ]
+ },
+ "/app2/api/smart-trip/": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.oneButtonStartCreate"
+  ],
+  "count": 1,
+  "params": [
+   "carId",
+   "loading"
+  ]
+ },
+ "/app2/api/smart-trip/delete/": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.oneButtonStartCreate"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app2/api/smart-trip/enable-status/": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.oneButtonStartCreate"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app2/api/smart-trip/execute/": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.oneButtonStartCreate"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app2/api/smart-trip/get-history": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.oneButtonStartCreate"
+  ],
+  "count": 1,
+  "params": [
+   "carId"
+  ]
+ },
+ "/app2/api/pay/resource-list": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.remoteAnswer",
+   "micro.cn.com.uni.serviceMall",
+   "micro.cn.com.uni.skinShop"
+  ],
+  "count": 3,
+  "params": [
+   "carId",
+   "redeemCode"
+  ]
+ },
+ "/appserver/api/file/getMediaFilesByTaskId": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.remotePhoto"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/appserver/api/file/getMediaFilesByUserIdAndCarId": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.remotePhoto"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/appserver/api/file/removeFileByRecordIds": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.remotePhoto"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/appserver/api/file/deleteByUserIdAndCarId": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.remotePhoto"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app2/api/file/clear-take-photo": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.remotePhoto"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app2/api/ota/appointment-upgrade": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.remoteUpgrade",
+   "micro.cn.com.uni.remoteUpgradeV2"
+  ],
+  "count": 2,
+  "params": [
+   "carId"
+  ]
+ },
+ "/app2/api/ota/get-order-result": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.remoteUpgrade"
+  ],
+  "count": 1,
+  "params": [
+   "carId"
+  ]
+ },
+ "/app2/api/ota/get-appointment-upgrade-record": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.remoteUpgradeV2"
+  ],
+  "count": 1,
+  "params": [
+   "carId"
+  ]
+ },
+ "/app2/api/v2/security-guard/update-accredit": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.securityGuard"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app2/api/v2/security-guard/add-accredit": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.securityGuard"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app2/api/v2/security-guard/update-scenario": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.securityGuard"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app2/api/v2/security-guard/get-accredit": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.securityGuard"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app2/api/user-profile/update-profile": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.sentinelMode"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app2/api/user-profile/get-profile": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.sentinelMode"
+  ],
+  "count": 1,
+  "params": []
+ },
+ "/app2/api/shop/skin/skin-compound": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.serviceMall",
+   "micro.cn.com.uni.skinShop"
+  ],
+  "count": 2,
+  "params": [
+   "advLocationCode",
+   "appCode",
+   "carId"
+  ]
+ },
+ "/app2/api/shop/check-rights-by-codes": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.serviceMall",
+   "micro.cn.com.uni.skinShop"
+  ],
+  "count": 2,
+  "params": [
+   "carId",
+   "goodsId",
+   "redeemCode",
+   "salesChannel",
+   "salesChannelCode"
+  ]
+ },
+ "/app2/api/shop/redeem-code/detail": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.serviceMall",
+   "micro.cn.com.uni.skinShop"
+  ],
+  "count": 2,
+  "params": [
+   "carId",
+   "redeemCode",
+   "salesChannel",
+   "salesChannelCode"
+  ]
+ },
+ "/app-apigw/shop/api/v1/app/redeem-code/consume": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.serviceMall",
+   "micro.cn.com.uni.skinShop"
+  ],
+  "count": 2,
+  "params": [
+   "carId",
+   "redeemCode",
+   "salesChannel"
+  ]
+ },
+ "/app2/api/shop/advertise/query-advertise-list": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.serviceMall",
+   "micro.cn.com.uni.skinShop"
+  ],
+  "count": 2,
+  "params": [
+   "advLocationCode",
+   "appCode",
+   "carId",
+   "salesChannelCode"
+  ]
+ },
+ "/app2/api/shop/goods-label/get-label-by-condition": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.serviceMall",
+   "micro.cn.com.uni.skinShop"
+  ],
+  "count": 2,
+  "params": [
+   "carId",
+   "labelCode",
+   "labelType"
+  ]
+ },
+ "/app2/api/shop/rights/app-skin-rights-list": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.serviceMall",
+   "micro.cn.com.uni.skinShop"
+  ],
+  "count": 2,
+  "params": [
+   "advLocationCode",
+   "appCode",
+   "carId",
+   "channelCode",
+   "channelName",
+   "redeemCode",
+   "salesChannel",
+   "salesChannelCode"
+  ]
+ },
+ "/app2/api/shop/goods/goods-check-for-app-version": {
+  "methods": [
+   "GET",
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.serviceMall",
+   "micro.cn.com.uni.skinShop"
+  ],
+  "count": 2,
+  "params": [
+   "carId",
+   "goodsId",
+   "orderId",
+   "salesChannelCode"
+  ]
+ },
+ "/oauth/api/tencent_aic/cancelQrCodeOauth": {
+  "methods": [
+   "POST"
+  ],
+  "modules": [
+   "micro.cn.com.uni.tencentCar"
+  ],
+  "count": 1,
+  "params": [
+   "qrcodeId"
+  ]
+ },
+ "/app2/api/mall/digital/goods": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.ushare"
+  ],
+  "count": 1,
+  "params": [
+   "carId"
+  ]
+ },
+ "/app2/api/mall/digital/balance": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.ushare"
+  ],
+  "count": 1,
+  "params": [
+   "carId"
+  ]
+ },
+ "/app2/api/mall/digital/orders": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.ushare"
+  ],
+  "count": 1,
+  "params": [
+   "carId",
+   "limit",
+   "page",
+   "vin"
+  ]
+ },
+ "/app2/api/mall/digital/goods/detail": {
+  "methods": [
+   "GET"
+  ],
+  "modules": [
+   "micro.cn.com.uni.ushare"
+  ],
+  "count": 1,
+  "params": [
+   "carId",
+   "goodsId",
+   "limit",
+   "page",
+   "vin"
+  ]
+ }
+}

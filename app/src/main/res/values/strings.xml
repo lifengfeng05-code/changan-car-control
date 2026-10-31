@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">长安控车</string>
+    <string name="login_title">账号登录</string>
+    <string name="phone_hint">请输入手机号</string>
+    <string name="password_hint">请输入密码</string>
+    <string name="login_btn">登录</string>
+    <string name="loading">加载中...</string>
+    <string name="car_status_title">车辆状态</string>
+    <string name="control_title">远程控制</string>
+    <string name="send_success">指令发送成功</string>
+    <string name="send_failed">指令发送失败</string>
+    <string name="network_error">网络连接异常</string>
+    <string name="token_expired">登录已过期，请重新登录</string>
+    <string name="widget_desc">车况与一键闭锁/解锁</string>
+</resources>

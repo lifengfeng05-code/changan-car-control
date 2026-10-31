@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root_scroll"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/bg_login" android:fillViewport="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:gravity="center_horizontal" android:orientation="vertical" android:padding="32dp">
+
+    <ImageView android:layout_width="90dp" android:layout_height="90dp" android:layout_marginTop="30dp"
+        android:src="@drawable/logo_app" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp"
+        android:text="长安汽车" android:textColor="@android:color/white" android:textSize="26sp" android:textStyle="bold" />
+    <!-- 表单内容区域：白色毛玻璃效果 -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="28dp" android:orientation="vertical"
+        android:background="@drawable/bg_login_form" android:elevation="4dp"
+        android:padding="20dp">
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="短信验证码登录" android:textColor="@color/text_primary" android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp"
+            android:hint="手机号" android:textColorHint="@color/text_hint"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/et_phone"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:inputType="phone" android:maxLength="11" android:textColor="@color/text_primary" android:textSize="17sp" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <LinearLayout android:id="@+id/sms_code_area"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp"
+            android:orientation="horizontal" android:gravity="center_vertical" android:visibility="visible">
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:hint="短信验证码" android:textColorHint="@color/text_hint"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/et_sms_code"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:inputType="number" android:maxLength="6" android:textColor="@color/text_primary" android:textSize="17sp" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <Button android:id="@+id/btn_send_code" android:layout_width="110dp" android:layout_height="48dp"
+                android:layout_marginStart="8dp" android:backgroundTint="@color/colorAccent"
+                android:text="获取验证码" android:textAllCaps="false" android:textColor="@color/text_primary" android:textSize="13sp" />
+        </LinearLayout>
+
+        <Button android:id="@+id/btn_login" android:layout_width="match_parent" android:layout_height="52dp"
+            android:layout_marginTop="24dp" android:backgroundTint="@color/colorAccent"
+            android:enabled="false" android:text="登 录" android:textAllCaps="false"
+            android:textColor="@color/text_primary" android:textSize="17sp" android:textStyle="bold" />
+
+        <ProgressBar android:id="@+id/progress_bar" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:visibility="gone"
+            android:layout_gravity="center_horizontal" />
+
+    </LinearLayout>
+</LinearLayout>
+</ScrollView>

@@ -1,0 +1,3287 @@
+[
+ {
+  "path": "/appserver/AI/getAnswer",
+  "method": "POST",
+  "group": "AI",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/AI/getHotQuestion",
+  "method": "POST",
+  "group": "AI",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/AI/getTucaoContentType",
+  "method": "POST",
+  "group": "AI",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/actives/isInvolevdActivity",
+  "method": "GET",
+  "group": "actives",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/ad/",
+  "method": "POST",
+  "group": "ad",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/appLog/recordAppLogWithToken",
+  "method": "POST",
+  "group": "appLog",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/appResource/get3dCarResource",
+  "method": "POST",
+  "group": "appResource",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/appResource/getExchangeCodeAllowance",
+  "method": "POST",
+  "group": "appResource",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appService/btKey/bindCar",
+  "method": "POST",
+  "group": "appService",
+  "modules": [
+   "DevApp"
+  ]
+ },
+ {
+  "path": "/appService/btKey/getCheckCode",
+  "method": "POST",
+  "group": "appService",
+  "modules": [
+   "DevApp"
+  ]
+ },
+ {
+  "path": "/appService/btKey/getSN",
+  "method": "POST",
+  "group": "appService",
+  "modules": [
+   "DevApp"
+  ]
+ },
+ {
+  "path": "/appService/btKey/syncUser",
+  "method": "POST",
+  "group": "appService",
+  "modules": [
+   "DevApp"
+  ]
+ },
+ {
+  "path": "/appService/face/getAllUser",
+  "method": "POST",
+  "group": "appService",
+  "modules": [
+   "DevApp"
+  ]
+ },
+ {
+  "path": "/appserver/api/appShare/create",
+  "method": "POST",
+  "group": "appShare",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/bluetooth/auth_code",
+  "method": "POST",
+  "group": "bluetooth",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/bluetooth/check_code",
+  "method": "POST",
+  "group": "bluetooth",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/cac/api/v1/oauth2/refresh_token",
+  "method": "POST",
+  "group": "cac",
+  "modules": [
+   "DevApp"
+  ]
+ },
+ {
+  "path": "/cac/api/v1/oauth2/refresh_token",
+  "method": "GET",
+  "group": "cac",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/api/car/control",
+  "method": "POST",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/api/car/controlAuth",
+  "method": "POST",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/api/car/getControlInfo",
+  "method": "POST",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/api/car/getControlInfoByTaskId",
+  "method": "POST",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/api/car/getControlStatus",
+  "method": "POST",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/api/car/getRemainWakeupTimes",
+  "method": "POST",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/api/car/shareDigitaKey",
+  "method": "POST",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/api/car/wakeupTu",
+  "method": "POST",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/api/v2/car/get-detail-by-vin",
+  "method": "GET",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/car/authUser",
+  "method": "POST",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/car/checkUser",
+  "method": "POST",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/car/data",
+  "method": "GET",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/car/detail",
+  "method": "GET",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/car/func",
+  "method": "GET",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/car/location",
+  "method": "GET",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/car/manual",
+  "method": "GET",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/car/perms",
+  "method": "GET",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/car/removeUser",
+  "method": "GET",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/car/revoke",
+  "method": "POST",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/car/share/checkPhone",
+  "method": "POST",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/car/share/func",
+  "method": "GET",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/car/sharerInfo",
+  "method": "GET",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/car/update",
+  "method": "GET",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/car/users",
+  "method": "GET",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/car/authCar",
+  "method": "GET",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/car/delete-history-by-id",
+  "method": "GET",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/car/getSharerInfo",
+  "method": "GET",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/car/perms",
+  "method": "GET",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/car/share/func",
+  "method": "GET",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/car/users",
+  "method": "GET",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/v3/car/auth-car",
+  "method": "POST",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ]
+ },
+ {
+  "path": "/app2/api/v3/car/share/func",
+  "method": "POST",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ]
+ },
+ {
+  "path": "/app2/api/v3/car/share/limit",
+  "method": "GET",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ]
+ },
+ {
+  "path": "/appserver/api/car/addDemoCar",
+  "method": "POST",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/car/checkPin",
+  "method": "POST",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/car/findPin",
+  "method": "POST",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/car/getFreeProduct",
+  "method": "POST",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/car/getOilTypeList",
+  "method": "GET",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/car/isCorrectPin",
+  "method": "POST",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/car/sendActiveSMS",
+  "method": "POST",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/car/setPin",
+  "method": "POST",
+  "group": "car",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/car-report/car-energy-trend",
+  "method": "GET",
+  "group": "car-report",
+  "modules": [
+   "micro.cn.com.uni.carReport",
+   "micro.cn.com.uni.carReportV2"
+  ]
+ },
+ {
+  "path": "/app2/api/car-report/car-report-day",
+  "method": "GET",
+  "group": "car-report",
+  "modules": [
+   "micro.cn.com.uni.carReport",
+   "micro.cn.com.uni.carReportV2"
+  ]
+ },
+ {
+  "path": "/app2/api/car-report/car-report-month",
+  "method": "GET",
+  "group": "car-report",
+  "modules": [
+   "micro.cn.com.uni.carReport"
+  ]
+ },
+ {
+  "path": "/app2/api/car-report/get-status",
+  "method": "GET",
+  "group": "car-report",
+  "modules": [
+   "micro.cn.com.uni.carReport",
+   "micro.cn.com.uni.carReportV2"
+  ]
+ },
+ {
+  "path": "/app2/api/car-report/getCarUseReportMonth",
+  "method": "GET",
+  "group": "car-report",
+  "modules": [
+   "micro.cn.com.uni.carReportV2"
+  ]
+ },
+ {
+  "path": "/app2/api/car-report/mileage-rank-like",
+  "method": "GET",
+  "group": "car-report",
+  "modules": [
+   "micro.cn.com.uni.carReportV2"
+  ]
+ },
+ {
+  "path": "/app2/api/car-report/mileage-rank-list",
+  "method": "GET",
+  "group": "car-report",
+  "modules": [
+   "micro.cn.com.uni.carReportV2"
+  ]
+ },
+ {
+  "path": "/app2/api/car-report/mileage-rank-my",
+  "method": "GET",
+  "group": "car-report",
+  "modules": [
+   "micro.cn.com.uni.carReportV2"
+  ]
+ },
+ {
+  "path": "/appserver/api/carDriveInfoCount/geCarDriveInfoByUser",
+  "method": "POST",
+  "group": "carDriveInfoCount",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/carDriveInfoCount/setDrivingHistroyClose",
+  "method": "GET",
+  "group": "carDriveInfoCount",
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ]
+ },
+ {
+  "path": "/appserver/api/carDriveInfoCount/setDrivingHistroyCloseWithPin",
+  "method": "POST",
+  "group": "carDriveInfoCount",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/carSeries/getCarSeriesByParentsId",
+  "method": "POST",
+  "group": "carSeries",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/carSeries/getFileSource",
+  "method": "POST",
+  "group": "carSeries",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/carSeries/getRootCarSeries",
+  "method": "POST",
+  "group": "carSeries",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/carcheck/getAllCheckItem",
+  "method": "POST",
+  "group": "carcheck",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/carcheck/getCheckResult",
+  "method": "POST",
+  "group": "carcheck",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/cardata/getCarLocation",
+  "method": "POST",
+  "group": "cardata",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/cardata/getRankPercentByMileage",
+  "method": "POST",
+  "group": "cardata",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/cardata/historyTrackDetail",
+  "method": "POST",
+  "group": "cardata",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/config/getBaseConfig",
+  "method": "POST",
+  "group": "config",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app-apigw/content-api/api/v1/protocol/query-protocol-empower-info",
+  "method": "GET",
+  "group": "content-api",
+  "modules": [
+   "micro.cn.com.uni.drivingTrack",
+   "micro.cn.com.uni.newUshare"
+  ]
+ },
+ {
+  "path": "/app2/api/control/auth",
+  "method": "POST",
+  "group": "control",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/control/change-pin",
+  "method": "POST",
+  "group": "control",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/control/check-pin",
+  "method": "POST",
+  "group": "control",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/control/createPinVerifyCode",
+  "method": "POST",
+  "group": "control",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/control/execute",
+  "method": "POST",
+  "group": "control",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/control/reset-pin",
+  "method": "POST",
+  "group": "control",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/control/set-pin",
+  "method": "POST",
+  "group": "control",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/control/preset",
+  "method": "POST",
+  "group": "control",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/control/wifi-setting",
+  "method": "GET",
+  "group": "control",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/v3/control/change-pin",
+  "method": "POST",
+  "group": "control",
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ]
+ },
+ {
+  "path": "/app2/api/v5/control/get-pin-expiration",
+  "method": "POST",
+  "group": "control",
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ]
+ },
+ {
+  "path": "/app2/api/v5/control/set-pin-expiration",
+  "method": "GET",
+  "group": "control",
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ]
+ },
+ {
+  "path": "/appserver/api/dealer/getCities",
+  "method": "GET",
+  "group": "dealer",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/destination/create",
+  "method": "POST",
+  "group": "destination",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/destination/weChatShared",
+  "method": "POST",
+  "group": "destination",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/api/device/getOtaUpgradeProcess",
+  "method": "POST",
+  "group": "device",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/api/device/getTboxUpdatePackage",
+  "method": "POST",
+  "group": "device",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/api/device/getUpdatePackage",
+  "method": "POST",
+  "group": "device",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/api/device/tboxUpdatePackageDownload",
+  "method": "POST",
+  "group": "device",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/api/device/tboxUpdatePackageInstall",
+  "method": "POST",
+  "group": "device",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/api/device/updatePackageInstall",
+  "method": "POST",
+  "group": "device",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/device/check",
+  "method": "GET",
+  "group": "device",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/device/upload",
+  "method": "POST",
+  "group": "device",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/device/getDeviceInfoByVin",
+  "method": "POST",
+  "group": "device",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/device/getDeviceListByCarId",
+  "method": "POST",
+  "group": "device",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/device/getDeviceListByCarIdWithHu",
+  "method": "POST",
+  "group": "device",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/device/getEnCodeTerminalWifiSetting",
+  "method": "GET",
+  "group": "device",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/device/getTerminalWifiSetting",
+  "method": "POST",
+  "group": "device",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/device/unbind",
+  "method": "POST",
+  "group": "device",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/dg/app/api/check/details",
+  "method": "POST",
+  "group": "dg",
+  "modules": [
+   "micro.cn.com.uni.cartestNew"
+  ]
+ },
+ {
+  "path": "/dg/app/api/check/list",
+  "method": "POST",
+  "group": "dg",
+  "modules": [
+   "micro.cn.com.uni.cartestNew"
+  ]
+ },
+ {
+  "path": "/dg/app/api/check/pressure-health",
+  "method": "GET",
+  "group": "dg",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/dg/app/api/check/result",
+  "method": "POST",
+  "group": "dg",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/driverCenter/etc/app/api/getCmdResult",
+  "method": "POST",
+  "group": "driverCenter",
+  "modules": [
+   "DevApp"
+  ]
+ },
+ {
+  "path": "/driverCenter/etc/app/api/queryEtcShowFlag",
+  "method": "POST",
+  "group": "driverCenter",
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ]
+ },
+ {
+  "path": "/driverCenter/etc/app/api/queryEtcStatus",
+  "method": "GET",
+  "group": "driverCenter",
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ]
+ },
+ {
+  "path": "/driverCenter/etc/app/api/sendMsgVersionTwo",
+  "method": "POST",
+  "group": "driverCenter",
+  "modules": [
+   "DevApp"
+  ]
+ },
+ {
+  "path": "/driverCenter/etc/app/api/signVersionTwo",
+  "method": "POST",
+  "group": "driverCenter",
+  "modules": [
+   "DevApp"
+  ]
+ },
+ {
+  "path": "/driverCenter/etc/app/api/smsCode",
+  "method": "POST",
+  "group": "driverCenter",
+  "modules": [
+   "DevApp"
+  ]
+ },
+ {
+  "path": "/driverCenter/etc/app/api/submitOrder",
+  "method": "POST",
+  "group": "driverCenter",
+  "modules": [
+   "DevApp"
+  ]
+ },
+ {
+  "path": "/driverCenter/etc/credential/getCredentialInfo",
+  "method": "POST",
+  "group": "driverCenter",
+  "modules": [
+   "DevApp"
+  ]
+ },
+ {
+  "path": "/driverCenter/etc/credential/save",
+  "method": "POST",
+  "group": "driverCenter",
+  "modules": [
+   "DevApp"
+  ]
+ },
+ {
+  "path": "/driverCenter/etc/uploadImg",
+  "method": "POST",
+  "group": "driverCenter",
+  "modules": [
+   "DevApp"
+  ]
+ },
+ {
+  "path": "/appserver/api/fence/cancelFenceNew",
+  "method": "POST",
+  "group": "fence",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/fence/getFencelist",
+  "method": "POST",
+  "group": "fence",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/fence/setFenceNew",
+  "method": "POST",
+  "group": "fence",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/file/clear-take-photo",
+  "method": "GET",
+  "group": "file",
+  "modules": [
+   "micro.cn.com.uni.remotePhoto"
+  ]
+ },
+ {
+  "path": "/app2/api/file/cloud",
+  "method": "GET",
+  "group": "file",
+  "modules": [
+   "micro.cn.com.uni.cloudCar",
+   "micro.cn.com.uni.remotePhoto"
+  ]
+ },
+ {
+  "path": "/app2/api/file/delete",
+  "method": "GET",
+  "group": "file",
+  "modules": [
+   "micro.cn.com.uni.cloudCar",
+   "micro.cn.com.uni.remotePhoto"
+  ]
+ },
+ {
+  "path": "/app2/api/file/download",
+  "method": "GET",
+  "group": "file",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/file/get-upload-url",
+  "method": "GET",
+  "group": "file",
+  "modules": [
+   "micro.cn.com.uni.authentication"
+  ]
+ },
+ {
+  "path": "/app2/api/file/info",
+  "method": "GET",
+  "group": "file",
+  "modules": [
+   "micro.cn.com.uni.cloudCar"
+  ]
+ },
+ {
+  "path": "/app2/api/file/register",
+  "method": "POST",
+  "group": "file",
+  "modules": [
+   "micro.cn.com.uni.cloudCar"
+  ]
+ },
+ {
+  "path": "/appserver/api/file/deleteByUserIdAndCarId",
+  "method": "POST",
+  "group": "file",
+  "modules": [
+   "micro.cn.com.uni.remotePhoto"
+  ]
+ },
+ {
+  "path": "/appserver/api/file/getMediaFilesByTaskId",
+  "method": "POST",
+  "group": "file",
+  "modules": [
+   "micro.cn.com.uni.remotePhoto"
+  ]
+ },
+ {
+  "path": "/appserver/api/file/getMediaFilesByUserIdAndCarId",
+  "method": "POST",
+  "group": "file",
+  "modules": [
+   "micro.cn.com.uni.remotePhoto"
+  ]
+ },
+ {
+  "path": "/appserver/api/file/removeFileByRecordIds",
+  "method": "POST",
+  "group": "file",
+  "modules": [
+   "micro.cn.com.uni.remotePhoto"
+  ]
+ },
+ {
+  "path": "/app-apigw/fmto/api/v3.1/maintain/app/carConfig",
+  "method": "GET",
+  "group": "fmto",
+  "modules": [
+   "micro.cn.com.uni.maintainNew"
+  ]
+ },
+ {
+  "path": "/app-apigw/fmto/api/v3.1/maintain/check",
+  "method": "GET",
+  "group": "fmto",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app-apigw/fmto/api/v3.1/maintain/item",
+  "method": "GET",
+  "group": "fmto",
+  "modules": [
+   "micro.cn.com.uni.maintainNew"
+  ]
+ },
+ {
+  "path": "/app-apigw/fmto/api/v3.1/maintain/manual",
+  "method": "GET",
+  "group": "fmto",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app-apigw/fmto/api/v3.1/maintain/records/create",
+  "method": "GET",
+  "group": "fmto",
+  "modules": [
+   "micro.cn.com.uni.maintainNew"
+  ]
+ },
+ {
+  "path": "/app-apigw/fmto/api/v3.1/maintain/records/update",
+  "method": "POST",
+  "group": "fmto",
+  "modules": [
+   "micro.cn.com.uni.maintainNew"
+  ]
+ },
+ {
+  "path": "/appserver/api/free/getTopUser",
+  "method": "POST",
+  "group": "free",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/huservice/deleteOrder",
+  "method": "GET",
+  "group": "huservice",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/huservice/orderDetails",
+  "method": "GET",
+  "group": "huservice",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/huservice/purchaseGoods",
+  "method": "POST",
+  "group": "huservice",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/huservice/queryPointBalance",
+  "method": "POST",
+  "group": "huservice",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/im/userAdd",
+  "method": "POST",
+  "group": "im",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/index/getCarData",
+  "method": "POST",
+  "group": "index",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/information/deleteInfoByTime",
+  "method": "POST",
+  "group": "information",
+  "modules": [
+   "micro.cn.com.uni.carMessage"
+  ]
+ },
+ {
+  "path": "/appserver/api/information/deleteInfoByTrackIds",
+  "method": "POST",
+  "group": "information",
+  "modules": [
+   "micro.cn.com.uni.carMessage"
+  ]
+ },
+ {
+  "path": "/appserver/api/information/getAllLatestInfo",
+  "method": "GET",
+  "group": "information",
+  "modules": [
+   "micro.cn.com.uni.carMessage"
+  ]
+ },
+ {
+  "path": "/appserver/api/information/getUnReadInfoNumber",
+  "method": "POST",
+  "group": "information",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/information/pageReceiverInfo",
+  "method": "POST",
+  "group": "information",
+  "modules": [
+   "micro.cn.com.uni.carMessage"
+  ]
+ },
+ {
+  "path": "/appserver/api/information/updateInformationStatus",
+  "method": "POST",
+  "group": "information",
+  "modules": [
+   "micro.cn.com.uni.carMessage"
+  ]
+ },
+ {
+  "path": "/appserver/api/information/updateReadStatusByTime",
+  "method": "GET",
+  "group": "information",
+  "modules": [
+   "micro.cn.com.uni.carMessage"
+  ]
+ },
+ {
+  "path": "/appserver/api/insurance/getList",
+  "method": "POST",
+  "group": "insurance",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/intelligence/getAnswerNew",
+  "method": "POST",
+  "group": "intelligence",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/intelligence/getEvaluation",
+  "method": "POST",
+  "group": "intelligence",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/intelligence/getIncallData",
+  "method": "GET",
+  "group": "intelligence",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/intelligence/getNoAnswer",
+  "method": "POST",
+  "group": "intelligence",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/intelligence/xiaoanHomePageCollocation",
+  "method": "GET",
+  "group": "intelligence",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/jd/activeAndBindDevice",
+  "method": "POST",
+  "group": "jd",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/maintenance/delete",
+  "method": "POST",
+  "group": "maintenance",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/mall/agent-list",
+  "method": "GET",
+  "group": "mall",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/mall/digital/balance",
+  "method": "GET",
+  "group": "mall",
+  "modules": [
+   "micro.cn.com.uni.ushare"
+  ]
+ },
+ {
+  "path": "/app2/api/mall/digital/balance/app",
+  "method": "GET",
+  "group": "mall",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/mall/digital/goods",
+  "method": "GET",
+  "group": "mall",
+  "modules": [
+   "micro.cn.com.uni.ushare"
+  ]
+ },
+ {
+  "path": "/app2/api/mall/digital/goods/detail",
+  "method": "GET",
+  "group": "mall",
+  "modules": [
+   "micro.cn.com.uni.ushare"
+  ]
+ },
+ {
+  "path": "/app2/api/mall/digital/orders",
+  "method": "GET",
+  "group": "mall",
+  "modules": [
+   "micro.cn.com.uni.ushare"
+  ]
+ },
+ {
+  "path": "/app2/api/mall/digital/orders/detail",
+  "method": "GET",
+  "group": "mall",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/mall/getPayInfo",
+  "method": "GET",
+  "group": "mall",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/mall/order-cancel",
+  "method": "GET",
+  "group": "mall",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/manual/getAllManualNew",
+  "method": "POST",
+  "group": "manual",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/manual/getMyManualNew",
+  "method": "POST",
+  "group": "manual",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/mt/uc/api/maintenance/delete",
+  "method": "POST",
+  "group": "mt",
+  "modules": [
+   "micro.cn.com.uni.maintainNew"
+  ]
+ },
+ {
+  "path": "/mt/uc/api/maintenance/history",
+  "method": "GET",
+  "group": "mt",
+  "modules": [
+   "micro.cn.com.uni.maintainNew"
+  ]
+ },
+ {
+  "path": "/mt/uc/api/maintenance/next",
+  "method": "GET",
+  "group": "mt",
+  "modules": [
+   "micro.cn.com.uni.maintainNew"
+  ]
+ },
+ {
+  "path": "/mt/uc/api/maintenance/selectInitItem",
+  "method": "GET",
+  "group": "mt",
+  "modules": [
+   "micro.cn.com.uni.maintainNew"
+  ]
+ },
+ {
+  "path": "/mt/uc/api/trade/date",
+  "method": "GET",
+  "group": "mt",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/mt/uc/api/trade/dealer/adviser",
+  "method": "GET",
+  "group": "mt",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/mt/uc/api/trade/dealer/list",
+  "method": "GET",
+  "group": "mt",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/mt/uc/api/trade/list",
+  "method": "GET",
+  "group": "mt",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/mt/uc/api/trade/lock",
+  "method": "POST",
+  "group": "mt",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/mt/uc/api/trade/order",
+  "method": "POST",
+  "group": "mt",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/mt/uc/api/trade/order/cancel",
+  "method": "POST",
+  "group": "mt",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/mt/uc/api/trade/order/detail",
+  "method": "GET",
+  "group": "mt",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/mt/uc/api/trade/order/list",
+  "method": "GET",
+  "group": "mt",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/mt/uc/api/trade/time",
+  "method": "GET",
+  "group": "mt",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/oauth/wt/getBindStaus",
+  "method": "POST",
+  "group": "oauth",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/oauth/api/tencent_aic/cancelQrCodeOauth",
+  "method": "POST",
+  "group": "oauth",
+  "modules": [
+   "micro.cn.com.uni.tencentCar"
+  ]
+ },
+ {
+  "path": "/oauth/api/tencent_aic/confirmLogin",
+  "method": "POST",
+  "group": "oauth",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/oauth/token",
+  "method": "POST",
+  "group": "oauth",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/oauth2login/token/stageOne",
+  "method": "POST",
+  "group": "oauth2login",
+  "modules": [
+   "micro.cn.com.uni.cubeScenePro",
+   "micro.cn.com.uni.drivingTrack"
+  ]
+ },
+ {
+  "path": "/app2/api/ocr/recognizeGeneralInvoice",
+  "method": "POST",
+  "group": "ocr",
+  "modules": [
+   "micro.cn.com.uni.authentication"
+  ]
+ },
+ {
+  "path": "/open/api/v2/car/control/notify_nav",
+  "method": "POST",
+  "group": "open",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/openService/oscarcontrol/car/api/V2/carControl",
+  "method": "POST",
+  "group": "openService",
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ]
+ },
+ {
+  "path": "/openService/oscarcontrol/car/api/V2/getTaskIdResult",
+  "method": "GET",
+  "group": "openService",
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ]
+ },
+ {
+  "path": "/openService/oscarcontrol/car/api/car-condition-map/query",
+  "method": "GET",
+  "group": "openService",
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ]
+ },
+ {
+  "path": "/app2/api/v3/optimized/user/cars-search",
+  "method": "POST",
+  "group": "optimized",
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ]
+ },
+ {
+  "path": "/app-apigw/orchestrate/api/smart-trip/vehicle/v1.0/list",
+  "method": "GET",
+  "group": "orchestrate",
+  "modules": [
+   "micro.cn.com.uni.oneButtonStart"
+  ]
+ },
+ {
+  "path": "/app2/api/ota/appointment-upgrade",
+  "method": "GET",
+  "group": "ota",
+  "modules": [
+   "micro.cn.com.uni.remoteUpgrade",
+   "micro.cn.com.uni.remoteUpgradeV2"
+  ]
+ },
+ {
+  "path": "/app2/api/ota/get-appointment-upgrade-record",
+  "method": "GET",
+  "group": "ota",
+  "modules": [
+   "micro.cn.com.uni.remoteUpgradeV2"
+  ]
+ },
+ {
+  "path": "/app2/api/ota/get-order-result",
+  "method": "GET",
+  "group": "ota",
+  "modules": [
+   "micro.cn.com.uni.remoteUpgrade"
+  ]
+ },
+ {
+  "path": "/app2/api/ota/get-upgrade-detail",
+  "method": "GET",
+  "group": "ota",
+  "modules": [
+   "micro.cn.com.uni.carList",
+   "micro.cn.com.uni.remoteUpgrade"
+  ]
+ },
+ {
+  "path": "/appserver/api/ota/clients/cancelOrderUpgrade",
+  "method": "POST",
+  "group": "ota",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/ota/clients/editOrderUpgradeTime",
+  "method": "POST",
+  "group": "ota",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/ota/clients/getLatestOrderHistoryRecord",
+  "method": "POST",
+  "group": "ota",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/ota/clients/getOrderUpgrade",
+  "method": "POST",
+  "group": "ota",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/ota/clients/getRemoteUpgradeList",
+  "method": "POST",
+  "group": "ota",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/ota/clients/getUpgradeInfo",
+  "method": "POST",
+  "group": "ota",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/ota/clients/immediateInstall",
+  "method": "POST",
+  "group": "ota",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/ota/clients/orderUpgrade",
+  "method": "POST",
+  "group": "ota",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/ota/api/clients/apk/info",
+  "method": "POST",
+  "group": "ota",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/ota/api/clients/apk/versionFeature",
+  "method": "POST",
+  "group": "ota",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/ota/api/clients/apps/download",
+  "method": "POST",
+  "group": "ota",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/ota/api/clients/apps/modules",
+  "method": "POST",
+  "group": "ota",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/ota/api/clients/apps/validate",
+  "method": "POST",
+  "group": "ota",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/ota/api/clients/modules/download",
+  "method": "POST",
+  "group": "ota",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/pay/resource-list",
+  "method": "GET",
+  "group": "pay",
+  "modules": [
+   "micro.cn.com.uni.remoteAnswer",
+   "micro.cn.com.uni.serviceMall"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/pin/get-pin-set",
+  "method": "POST",
+  "group": "pin",
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/pin/update-pin-set",
+  "method": "GET",
+  "group": "pin",
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ]
+ },
+ {
+  "path": "/app2/api/protocol/query-empower-info",
+  "method": "POST",
+  "group": "protocol",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/qp/star",
+  "method": "POST",
+  "group": "qp",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/rank/getRankList",
+  "method": "POST",
+  "group": "rank",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/real-name-auth/bind",
+  "method": "POST",
+  "group": "real-name-auth",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/real-name-auth/check-car",
+  "method": "GET",
+  "group": "real-name-auth",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/real-name-auth/check-ticket",
+  "method": "POST",
+  "group": "real-name-auth",
+  "modules": [
+   "micro.cn.com.uni.authentication"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/real-name-auth/get-live-result",
+  "method": "GET",
+  "group": "real-name-auth",
+  "modules": [
+   "micro.cn.com.uni.authentication"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/real-name-auth/get-live-type",
+  "method": "POST",
+  "group": "real-name-auth",
+  "modules": [
+   "micro.cn.com.uni.authentication"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/real-name-auth/get-supplement-cert-info",
+  "method": "GET",
+  "group": "real-name-auth",
+  "modules": [
+   "micro.cn.com.uni.authentication"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/real-name-auth/get-supplement-list",
+  "method": "GET",
+  "group": "real-name-auth",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carList"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/real-name-auth/get-supplement-status",
+  "method": "GET",
+  "group": "real-name-auth",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/real-name-auth/get-text",
+  "method": "GET",
+  "group": "real-name-auth",
+  "modules": [
+   "micro.cn.com.uni.authentication"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/real-name-auth/supplement-real-name",
+  "method": "POST",
+  "group": "real-name-auth",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/real-name-auth/unbind-second-car",
+  "method": "POST",
+  "group": "real-name-auth",
+  "modules": [
+   "micro.cn.com.uni.authentication"
+  ]
+ },
+ {
+  "path": "/app2/api/v3/real-name-auth/filedown/",
+  "method": "GET",
+  "group": "real-name-auth",
+  "modules": [
+   "dist"
+  ]
+ },
+ {
+  "path": "/app2/api/v3/real-name-auth/getLiveRes",
+  "method": "GET",
+  "group": "real-name-auth",
+  "modules": [
+   "dist"
+  ]
+ },
+ {
+  "path": "/app2/api/v3/real-name-auth/getLivingCheckUrl",
+  "method": "POST",
+  "group": "real-name-auth",
+  "modules": [
+   "dist"
+  ]
+ },
+ {
+  "path": "/app2/api/v3/real-name-auth/getProtocol",
+  "method": "GET",
+  "group": "real-name-auth",
+  "modules": [
+   "dist"
+  ]
+ },
+ {
+  "path": "/app2/api/v3/real-name-auth/getRealNameRecord",
+  "method": "GET",
+  "group": "real-name-auth",
+  "modules": [
+   "dist"
+  ]
+ },
+ {
+  "path": "/app2/api/v3/real-name-auth/vinCheck",
+  "method": "GET",
+  "group": "real-name-auth",
+  "modules": [
+   "dist"
+  ]
+ },
+ {
+  "path": "/app2/api/v3/real-name-auth/vinCheckSecondHand",
+  "method": "GET",
+  "group": "real-name-auth",
+  "modules": [
+   "dist"
+  ]
+ },
+ {
+  "path": "/app2/api/realname/bind",
+  "method": "POST",
+  "group": "realname",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/rear-bluetooth/bind-bluetooth-key",
+  "method": "POST",
+  "group": "rear-bluetooth",
+  "modules": [
+   "micro.cn.com.uni.keDaKey"
+  ]
+ },
+ {
+  "path": "/app2/api/resource/detail",
+  "method": "GET",
+  "group": "resource",
+  "modules": [
+   "micro.cn.com.uni.cubeScene"
+  ]
+ },
+ {
+  "path": "/app2/api/resource/list",
+  "method": "GET",
+  "group": "resource",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/script/add",
+  "method": "POST",
+  "group": "script",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/script/addOrUpdate",
+  "method": "POST",
+  "group": "script",
+  "modules": [
+   "micro.cn.com.uni.cubeScene"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/script/addorupdate",
+  "method": "POST",
+  "group": "script",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/script/batchDel",
+  "method": "POST",
+  "group": "script",
+  "modules": [
+   "micro.cn.com.uni.cubeScenePro"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/script/capacity",
+  "method": "GET",
+  "group": "script",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/script/cmd/tree",
+  "method": "GET",
+  "group": "script",
+  "modules": [
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.cubeScenePro"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/script/copyFromSys",
+  "method": "POST",
+  "group": "script",
+  "modules": [
+   "micro.cn.com.uni.cubeScenePro"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/script/del",
+  "method": "POST",
+  "group": "script",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/script/edit",
+  "method": "POST",
+  "group": "script",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/script/enable",
+  "method": "POST",
+  "group": "script",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/script/event/tree",
+  "method": "GET",
+  "group": "script",
+  "modules": [
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.cubeScenePro"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/script/get-describe-model",
+  "method": "POST",
+  "group": "script",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/script/myList",
+  "method": "POST",
+  "group": "script",
+  "modules": [
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.cubeScenePro"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/script/mylist",
+  "method": "POST",
+  "group": "script",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/script/order",
+  "method": "POST",
+  "group": "script",
+  "modules": [
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.cubeScenePro"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/script/orderby",
+  "method": "POST",
+  "group": "script",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/script/params",
+  "method": "POST",
+  "group": "script",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/script/properties/dynamic/tree",
+  "method": "GET",
+  "group": "script",
+  "modules": [
+   "micro.cn.com.uni.cubeScene",
+   "micro.cn.com.uni.cubeScenePro"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/script/setAuto",
+  "method": "POST",
+  "group": "script",
+  "modules": [
+   "micro.cn.com.uni.cubeScenePro"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/script/specialList",
+  "method": "GET",
+  "group": "script",
+  "modules": [
+   "micro.cn.com.uni.cubeScenePro"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/script/sysList",
+  "method": "GET",
+  "group": "script",
+  "modules": [
+   "micro.cn.com.uni.cubeScenePro"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/script/update-description",
+  "method": "POST",
+  "group": "script",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/script/updateCheck",
+  "method": "POST",
+  "group": "script",
+  "modules": [
+   "micro.cn.com.uni.cubeScene"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/script/updateDescription",
+  "method": "POST",
+  "group": "script",
+  "modules": [
+   "micro.cn.com.uni.cubeScene"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/script/updateResp",
+  "method": "POST",
+  "group": "script",
+  "modules": [
+   "micro.cn.com.uni.cubeScene"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/script-card/updateResp",
+  "method": "POST",
+  "group": "script-card",
+  "modules": [
+   "micro.cn.com.uni.cubeScene"
+  ]
+ },
+ {
+  "path": "/app2/api/security/key",
+  "method": "GET",
+  "group": "security",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/security/key",
+  "method": "GET",
+  "group": "security",
+  "modules": [
+   "dist",
+   "micro.cn.com.uni.carList"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/security-guard/add-accredit",
+  "method": "POST",
+  "group": "security-guard",
+  "modules": [
+   "micro.cn.com.uni.securityGuard"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/security-guard/get-accredit",
+  "method": "POST",
+  "group": "security-guard",
+  "modules": [
+   "micro.cn.com.uni.securityGuard"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/security-guard/update-accredit",
+  "method": "POST",
+  "group": "security-guard",
+  "modules": [
+   "micro.cn.com.uni.securityGuard"
+  ]
+ },
+ {
+  "path": "/app2/api/v2/security-guard/update-scenario",
+  "method": "POST",
+  "group": "security-guard",
+  "modules": [
+   "micro.cn.com.uni.securityGuard"
+  ]
+ },
+ {
+  "path": "/app/api/1.0/server/host",
+  "method": "GET",
+  "group": "server",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/share/createShare",
+  "method": "POST",
+  "group": "share",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app-apigw/shop/api/v1/app/pay/cycle-pay/agreement-apply",
+  "method": "POST",
+  "group": "shop",
+  "modules": [
+   "micro.cn.com.uni.newUshare",
+   "micro.cn.com.uni.serviceMall"
+  ]
+ },
+ {
+  "path": "/app-apigw/shop/api/v1/app/pay/cycle-pay/check-agreement-condition",
+  "method": "GET",
+  "group": "shop",
+  "modules": [
+   "micro.cn.com.uni.newUshare",
+   "micro.cn.com.uni.serviceMall"
+  ]
+ },
+ {
+  "path": "/app-apigw/shop/api/v1/app/pay/cycle-pay/query-agreement-detail",
+  "method": "GET",
+  "group": "shop",
+  "modules": [
+   "micro.cn.com.uni.newUshare",
+   "micro.cn.com.uni.serviceMall"
+  ]
+ },
+ {
+  "path": "/app-apigw/shop/api/v1/app/pay/cycle-pay/query-agreement-list",
+  "method": "GET",
+  "group": "shop",
+  "modules": [
+   "micro.cn.com.uni.newUshare"
+  ]
+ },
+ {
+  "path": "/app-apigw/shop/api/v1/app/pay/cycle-pay/un-agreement-apply",
+  "method": "POST",
+  "group": "shop",
+  "modules": [
+   "micro.cn.com.uni.newUshare"
+  ]
+ },
+ {
+  "path": "/app-apigw/shop/api/v1/app/pay/query-pay-method-by-commercial",
+  "method": "GET",
+  "group": "shop",
+  "modules": [
+   "micro.cn.com.uni.newUshare",
+   "micro.cn.com.uni.serviceMall"
+  ]
+ },
+ {
+  "path": "/app-apigw/shop/api/v1/app/redeem-code/consume",
+  "method": "GET",
+  "group": "shop",
+  "modules": [
+   "micro.cn.com.uni.serviceMall",
+   "micro.cn.com.uni.skinShop"
+  ]
+ },
+ {
+  "path": "/app-apigw/shop/api/v1/app/rights/carrier-data/balance-list",
+  "method": "POST",
+  "group": "shop",
+  "modules": [
+   "micro.cn.com.uni.newUshare",
+   "micro.cn.com.uni.serviceMall"
+  ]
+ },
+ {
+  "path": "/app2/api/shop/advertise/query-advertise-list",
+  "method": "GET",
+  "group": "shop",
+  "modules": [
+   "micro.cn.com.uni.serviceMall",
+   "micro.cn.com.uni.skinShop"
+  ]
+ },
+ {
+  "path": "/app2/api/shop/check-rights-by-codes",
+  "method": "POST",
+  "group": "shop",
+  "modules": [
+   "micro.cn.com.uni.serviceMall",
+   "micro.cn.com.uni.skinShop"
+  ]
+ },
+ {
+  "path": "/app2/api/shop/get-pay-message",
+  "method": "GET",
+  "group": "shop",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/shop/goods-label/get-label-by-condition",
+  "method": "GET",
+  "group": "shop",
+  "modules": [
+   "micro.cn.com.uni.serviceMall",
+   "micro.cn.com.uni.skinShop"
+  ]
+ },
+ {
+  "path": "/app2/api/shop/goods/goods-check-for-app-version",
+  "method": "GET",
+  "group": "shop",
+  "modules": [
+   "micro.cn.com.uni.serviceMall",
+   "micro.cn.com.uni.skinShop"
+  ]
+ },
+ {
+  "path": "/app2/api/shop/list",
+  "method": "GET",
+  "group": "shop",
+  "modules": [
+   "micro.cn.com.uni.newUshare",
+   "micro.cn.com.uni.serviceMall"
+  ]
+ },
+ {
+  "path": "/app2/api/shop/order-cancel",
+  "method": "POST",
+  "group": "shop",
+  "modules": [
+   "micro.cn.com.uni.newUshare",
+   "micro.cn.com.uni.serviceMall"
+  ]
+ },
+ {
+  "path": "/app2/api/shop/order-delete",
+  "method": "GET",
+  "group": "shop",
+  "modules": [
+   "micro.cn.com.uni.newUshare",
+   "micro.cn.com.uni.serviceMall"
+  ]
+ },
+ {
+  "path": "/app2/api/shop/order-detail",
+  "method": "GET",
+  "group": "shop",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/shop/order-place",
+  "method": "GET",
+  "group": "shop",
+  "modules": [
+   "micro.cn.com.uni.newUshare",
+   "micro.cn.com.uni.serviceMall"
+  ]
+ },
+ {
+  "path": "/app2/api/shop/order-search",
+  "method": "GET",
+  "group": "shop",
+  "modules": [
+   "micro.cn.com.uni.newUshare",
+   "micro.cn.com.uni.serviceMall"
+  ]
+ },
+ {
+  "path": "/app2/api/shop/query-goods-detail",
+  "method": "GET",
+  "group": "shop",
+  "modules": [
+   "micro.cn.com.uni.newUshare",
+   "micro.cn.com.uni.serviceMall"
+  ]
+ },
+ {
+  "path": "/app2/api/shop/query-goods-list",
+  "method": "GET",
+  "group": "shop",
+  "modules": [
+   "micro.cn.com.uni.newUshare",
+   "micro.cn.com.uni.serviceMall"
+  ]
+ },
+ {
+  "path": "/app2/api/shop/redeem-code/detail",
+  "method": "GET",
+  "group": "shop",
+  "modules": [
+   "micro.cn.com.uni.serviceMall",
+   "micro.cn.com.uni.skinShop"
+  ]
+ },
+ {
+  "path": "/app2/api/shop/rights/app-skin-rights-list",
+  "method": "GET",
+  "group": "shop",
+  "modules": [
+   "micro.cn.com.uni.serviceMall",
+   "micro.cn.com.uni.skinShop"
+  ]
+ },
+ {
+  "path": "/app2/api/shop/skin/skin-compound",
+  "method": "POST",
+  "group": "shop",
+  "modules": [
+   "micro.cn.com.uni.serviceMall",
+   "micro.cn.com.uni.skinShop"
+  ]
+ },
+ {
+  "path": "/app2/api/smart-trip/",
+  "method": "GET",
+  "group": "smart-trip",
+  "modules": [
+   "micro.cn.com.uni.oneButtonStartCreate"
+  ]
+ },
+ {
+  "path": "/app2/api/smart-trip/delete/",
+  "method": "POST",
+  "group": "smart-trip",
+  "modules": [
+   "micro.cn.com.uni.oneButtonStartCreate"
+  ]
+ },
+ {
+  "path": "/app2/api/smart-trip/enable-status/",
+  "method": "POST",
+  "group": "smart-trip",
+  "modules": [
+   "micro.cn.com.uni.oneButtonStartCreate"
+  ]
+ },
+ {
+  "path": "/app2/api/smart-trip/execute/",
+  "method": "POST",
+  "group": "smart-trip",
+  "modules": [
+   "micro.cn.com.uni.oneButtonStartCreate"
+  ]
+ },
+ {
+  "path": "/app2/api/smart-trip/execute/status",
+  "method": "GET",
+  "group": "smart-trip",
+  "modules": [
+   "micro.cn.com.uni.oneButtonStart",
+   "micro.cn.com.uni.oneButtonStartCreate"
+  ]
+ },
+ {
+  "path": "/app2/api/smart-trip/get-history",
+  "method": "GET",
+  "group": "smart-trip",
+  "modules": [
+   "micro.cn.com.uni.oneButtonStartCreate"
+  ]
+ },
+ {
+  "path": "/app2/api/smart-trip/list",
+  "method": "GET",
+  "group": "smart-trip",
+  "modules": [
+   "micro.cn.com.uni.oneButtonStart",
+   "micro.cn.com.uni.oneButtonStartCreate"
+  ]
+ },
+ {
+  "path": "/appserver/api/sms/getImageCode",
+  "method": "POST",
+  "group": "sms",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/sms/sendVerifyCodeWithImage",
+  "method": "POST",
+  "group": "sms",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/store-lottery/award-list",
+  "method": "GET",
+  "group": "store-lottery",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/store-lottery/award-record",
+  "method": "GET",
+  "group": "store-lottery",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/store-lottery/draw",
+  "method": "GET",
+  "group": "store-lottery",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/store-lottery/event-award-record",
+  "method": "GET",
+  "group": "store-lottery",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/store-lottery/event-list",
+  "method": "GET",
+  "group": "store-lottery",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/store-lottery/get-detail",
+  "method": "GET",
+  "group": "store-lottery",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/store-lottery/surplus-times",
+  "method": "GET",
+  "group": "store-lottery",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/store-lottery/whether-add-times",
+  "method": "GET",
+  "group": "store-lottery",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/third/getBindingStatus",
+  "method": "POST",
+  "group": "third",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/third/thirdAcountUnbind",
+  "method": "POST",
+  "group": "third",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/trajectory/delete",
+  "method": "GET",
+  "group": "trajectory",
+  "modules": [
+   "micro.cn.com.uni.drivingTrack"
+  ]
+ },
+ {
+  "path": "/app2/api/trajectory/detail",
+  "method": "GET",
+  "group": "trajectory",
+  "modules": [
+   "micro.cn.com.uni.drivingTrack"
+  ]
+ },
+ {
+  "path": "/app2/api/trajectory/drive-experience",
+  "method": "GET",
+  "group": "trajectory",
+  "modules": [
+   "micro.cn.com.uni.drivingTrack"
+  ]
+ },
+ {
+  "path": "/app2/api/trajectory/enable",
+  "method": "GET",
+  "group": "trajectory",
+  "modules": [
+   "micro.cn.com.uni.drivingTrack"
+  ]
+ },
+ {
+  "path": "/app2/api/trajectory/list",
+  "method": "GET",
+  "group": "trajectory",
+  "modules": [
+   "micro.cn.com.uni.drivingTrack"
+  ]
+ },
+ {
+  "path": "/app2/api/trajectory/range-by-date",
+  "method": "GET",
+  "group": "trajectory",
+  "modules": [
+   "micro.cn.com.uni.drivingTrack"
+  ]
+ },
+ {
+  "path": "/app2/api/trajectory/status",
+  "method": "POST",
+  "group": "trajectory",
+  "modules": [
+   "micro.cn.com.uni.drivingTrack"
+  ]
+ },
+ {
+  "path": "/api/user/create",
+  "method": "POST",
+  "group": "user",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/api/user/faceIdDelete",
+  "method": "POST",
+  "group": "user",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/api/user/getFaceIdRegisterList",
+  "method": "POST",
+  "group": "user",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/api/user/getReplyStatus",
+  "method": "POST",
+  "group": "user",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/api/user/getUserTucaoAll",
+  "method": "POST",
+  "group": "user",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/api/user/login",
+  "method": "POST",
+  "group": "user",
+  "modules": [
+   "dist",
+   "micro.cn.com.uni.authentication"
+  ]
+ },
+ {
+  "path": "/api/user/logout",
+  "method": "POST",
+  "group": "user",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/api/user/mobileLogin",
+  "method": "POST",
+  "group": "user",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/api/user/tucao",
+  "method": "POST",
+  "group": "user",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/api/user/tucaoIsExsit",
+  "method": "POST",
+  "group": "user",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/api/user/tucaoReply",
+  "method": "POST",
+  "group": "user",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/user/cars",
+  "method": "POST",
+  "group": "user",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/user/info/by-mobile",
+  "method": "GET",
+  "group": "user",
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ]
+ },
+ {
+  "path": "/app2/api/user/login/code",
+  "method": "POST",
+  "group": "user",
+  "modules": [
+   "micro.cn.com.uni.cubeScenePro",
+   "micro.cn.com.uni.drivingTrack"
+  ]
+ },
+ {
+  "path": "/app2/api/v3/user/cars-by-brand-codes",
+  "method": "GET",
+  "group": "user",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/v3/user/cars-by-brand-codes-paged",
+  "method": "GET",
+  "group": "user",
+  "modules": [
+   "micro.cn.com.uni.carList"
+  ]
+ },
+ {
+  "path": "/appauth/api/v2/user/sercret-login-solid",
+  "method": "POST",
+  "group": "user",
+  "modules": [
+   "micro.cn.com.uni.cubeScenePro",
+   "micro.cn.com.uni.drivingTrack"
+  ]
+ },
+ {
+  "path": "/appserver/api/user/checkCar",
+  "method": "GET",
+  "group": "user",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/user/checkPhone",
+  "method": "POST",
+  "group": "user",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/user/createStepOne",
+  "method": "POST",
+  "group": "user",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/user/createStepTwo",
+  "method": "POST",
+  "group": "user",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/user/createStepTwoSecret",
+  "method": "POST",
+  "group": "user",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/user/deleteBindCarList",
+  "method": "POST",
+  "group": "user",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/user/findPassword",
+  "method": "POST",
+  "group": "user",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/user/findPasswordStepOne",
+  "method": "POST",
+  "group": "user",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/user/findPasswordStepTwo",
+  "method": "POST",
+  "group": "user",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/user/findPasswordStepTwoSecret",
+  "method": "POST",
+  "group": "user",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/user/getBindCarList",
+  "method": "POST",
+  "group": "user",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/user/getUserInfoByToken",
+  "method": "POST",
+  "group": "user",
+  "modules": [
+   "DevApp"
+  ]
+ },
+ {
+  "path": "/appserver/api/user/unbindCar",
+  "method": "POST",
+  "group": "user",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/user/updatePasswordBytoken",
+  "method": "POST",
+  "group": "user",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/user/updatePhone",
+  "method": "POST",
+  "group": "user",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app2/api/user-profile/get-profile",
+  "method": "GET",
+  "group": "user-profile",
+  "modules": [
+   "micro.cn.com.uni.sentinelMode"
+  ]
+ },
+ {
+  "path": "/app2/api/user-profile/update-profile",
+  "method": "POST",
+  "group": "user-profile",
+  "modules": [
+   "micro.cn.com.uni.sentinelMode"
+  ]
+ },
+ {
+  "path": "/appserver/api/violation/getCarWarn",
+  "method": "POST",
+  "group": "violation",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/violation/getCarWarnByAuth",
+  "method": "POST",
+  "group": "violation",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/appserver/api/violation/getCityList",
+  "method": "POST",
+  "group": "violation",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app-apigw/vot-api-server/api/product/getProtocolTypeByCarId",
+  "method": "POST",
+  "group": "vot-api-server",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app-apigw/vot-api-server/api/v1/logHistory/cmdLogPage",
+  "method": "POST",
+  "group": "vot-api-server",
+  "modules": [
+   "micro.cn.com.uni.controlHistory"
+  ]
+ },
+ {
+  "path": "/app-apigw/vot-connect-conf-center/api/device/appGetCarConfFunc",
+  "method": "POST",
+  "group": "vot-connect-conf-center",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/app-apigw/vot-vrtm-car-condition/api/car/condition/latest/get",
+  "method": "GET",
+  "group": "vot-vrtm-car-condition",
+  "modules": [
+   "micro.cn.com.uni.carList",
+   "micro.cn.com.uni.oneButtonStartCreate"
+  ]
+ },
+ {
+  "path": "/wiki/uc/api/admin/collection/list",
+  "method": "GET",
+  "group": "wiki",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/wiki/uc/api/block",
+  "method": "GET",
+  "group": "wiki",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/wiki/uc/api/block",
+  "method": "GET",
+  "group": "wiki",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/wiki/uc/api/thread/view",
+  "method": "GET",
+  "group": "wiki",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ },
+ {
+  "path": "/wiki/uc/api/thread/view",
+  "method": "GET",
+  "group": "wiki",
+  "modules": [
+   "micro.cn.com.uni.authentication",
+   "micro.cn.com.uni.carAPA"
+  ]
+ }
+]
