@@ -38,4 +38,35 @@
 
     <color name="divider">#E5E5EA</color>
     <color name="shadow">#1A000000</color>
+
+    <!-- 主界面重构配色 -->
+    <color name="ui_screen_top">#F4F7FC</color>
+    <color name="ui_screen_bottom">#EAF0F8</color>
+    <color name="ui_surface">#FFFFFF</color>
+    <color name="ui_surface_muted">#F6F8FC</color>
+    <color name="ui_surface_pressed">#EAF1FB</color>
+    <color name="ui_border">#E5ECF5</color>
+    <color name="ui_border_strong">#D9E3F0</color>
+
+    <color name="ui_text_primary">#162033</color>
+    <color name="ui_text_secondary">#637288</color>
+    <color name="ui_text_hint">#97A4B5</color>
+
+    <color name="ui_primary">#245BFF</color>
+    <color name="ui_primary_dark">#1745D1</color>
+    <color name="ui_primary_soft">#E8F0FF</color>
+    <color name="ui_success">#18A36B</color>
+    <color name="ui_success_soft">#E5F7EF</color>
+    <color name="ui_warning">#E58A18</color>
+    <color name="ui_warning_soft">#FFF1DA</color>
+    <color name="ui_danger">#E64C5B</color>
+    <color name="ui_danger_soft">#FDEBED</color>
+    <color name="ui_purple">#7355D8</color>
+    <color name="ui_purple_soft">#EEE9FF</color>
+    <color name="ui_cyan">#119CB6</color>
+    <color name="ui_cyan_soft">#E2F5F9</color>
+    <color name="ui_orange">#E7793D</color>
+    <color name="ui_orange_soft">#FFEDE4</color>
+    <color name="ui_slate">#64748B</color>
+    <color name="ui_slate_soft">#EDF2F8</color>
 </resources>

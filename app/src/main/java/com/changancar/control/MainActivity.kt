@@ -67,6 +67,14 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        window.navigationBarColor = resources.getColor(R.color.ui_screen_bottom, null)
+        androidx.core.view.WindowCompat.getInsetsController(window, binding.root).apply {
+            isAppearanceLightStatusBars = true
+            isAppearanceLightNavigationBars = true
+        }
+        if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.Q) {
+            window.isNavigationBarContrastEnforced = false
+        }
 
         if (!CarControlApplication.getInstance().isLoggedIn()) {
             startActivity(Intent(this, LoginActivity::class.java))
@@ -103,6 +111,7 @@ class MainActivity : AppCompatActivity() {
         binding.tvFuelValue.text = "--"
         binding.tvOilMileageValue.text = "--"
         binding.tvTotalMileageValue.text = "--"
+        updateControlModeUI()
     }
 
     // ================================================================
@@ -205,17 +214,21 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun updateControlModeUI() {
-        if (isBluetoothControl) {
-            binding.tvControlNetwork.background = resources.getDrawable(R.drawable.bg_tab_inactive, null)
-            binding.tvControlNetwork.setTextColor(0xFF999999.toInt())
-            binding.tvControlBluetooth.background = resources.getDrawable(R.drawable.bg_tab_active, null)
-            binding.tvControlBluetooth.setTextColor(0xFFFFFFFF.toInt())
-        } else {
-            binding.tvControlNetwork.background = resources.getDrawable(R.drawable.bg_tab_active, null)
-            binding.tvControlNetwork.setTextColor(0xFFFFFFFF.toInt())
-            binding.tvControlBluetooth.background = resources.getDrawable(R.drawable.bg_tab_inactive, null)
-            binding.tvControlBluetooth.setTextColor(0xFF999999.toInt())
-        }
+        val activeBackground = resources.getDrawable(R.drawable.bg_tab_active, theme)
+        val inactiveBackground = resources.getDrawable(R.drawable.bg_tab_inactive, theme)
+        val inactiveColor = resources.getColor(R.color.ui_text_secondary, theme)
+        val activeTint = android.content.res.ColorStateList.valueOf(android.graphics.Color.WHITE)
+        val inactiveTint = android.content.res.ColorStateList.valueOf(inactiveColor)
+
+        val networkActive = !isBluetoothControl
+        binding.tvControlNetwork.background = if (networkActive) activeBackground else inactiveBackground
+        binding.tvControlBluetooth.background = if (networkActive) inactiveBackground else activeBackground
+        binding.tvControlNetwork.setTextColor(if (networkActive) android.graphics.Color.WHITE else inactiveColor)
+        binding.tvControlBluetooth.setTextColor(if (networkActive) inactiveColor else android.graphics.Color.WHITE)
+        binding.tvControlNetwork.compoundDrawableTintList = if (networkActive) activeTint else inactiveTint
+        binding.tvControlBluetooth.compoundDrawableTintList = if (networkActive) inactiveTint else activeTint
+        binding.tvControlNetwork.setTypeface(null, if (networkActive) android.graphics.Typeface.BOLD else android.graphics.Typeface.NORMAL)
+        binding.tvControlBluetooth.setTypeface(null, if (networkActive) android.graphics.Typeface.NORMAL else android.graphics.Typeface.BOLD)
     }
 
     private fun startBleScanAndConnect() {
@@ -381,28 +394,26 @@ class MainActivity : AppCompatActivity() {
             .show()
     }
 
-    /**
-     * 控车按钮的"激活态"：蓝底 + 文字/图标反白。
-     * 目前用于「启动」按钮（车辆运行中时点亮），其它按钮可复用。
-     */
+    /** 控车按钮的激活态：主色底、白色标签，图标置于白色圆形底上。 */
     private fun highlightControlButton(btn: android.view.View, active: Boolean) {
-        val accent = android.content.res.ColorStateList.valueOf(0xFF2F6BFF.toInt())
-        btn.backgroundTintList = if (active) accent else null
+        val primary = resources.getColor(R.color.ui_primary, theme)
+        val primarySoft = resources.getColor(R.color.ui_primary_soft, theme)
+        val textPrimary = resources.getColor(R.color.ui_text_primary, theme)
 
-        // 文字：激活时白色（蓝底）；图标：激活时用主题蓝（图标本身压在白圆底上，白色会看不见）
-        val textColor = if (active) android.graphics.Color.WHITE
-        else runCatching { androidx.core.content.ContextCompat.getColor(this, R.color.text_primary) }
-            .getOrDefault(android.graphics.Color.BLACK)
-        val iconColor = if (active) 0xFF2F6BFF.toInt()
-        else runCatching { androidx.core.content.ContextCompat.getColor(this, R.color.text_primary) }
-            .getOrDefault(android.graphics.Color.BLACK)
-        val iconTint = android.content.res.ColorStateList.valueOf(iconColor)
+        btn.backgroundTintList = if (active)
+            android.content.res.ColorStateList.valueOf(primary) else null
+        val labelColor = if (active) android.graphics.Color.WHITE else textPrimary
 
         if (btn is android.view.ViewGroup) {
             for (i in 0 until btn.childCount) {
                 when (val child = btn.getChildAt(i)) {
-                    is android.widget.TextView -> child.setTextColor(textColor)
-                    is android.widget.ImageView -> child.imageTintList = iconTint
+                    is android.widget.TextView -> child.setTextColor(labelColor)
+                    is android.widget.ImageView -> {
+                        child.imageTintList = android.content.res.ColorStateList.valueOf(primary)
+                        child.backgroundTintList = android.content.res.ColorStateList.valueOf(
+                            if (active) android.graphics.Color.WHITE else primarySoft
+                        )
+                    }
                 }
             }
         }
@@ -416,8 +427,8 @@ class MainActivity : AppCompatActivity() {
             carControlDenied = !perms.canControl
             if (carControlDenied) {
                 val extra = if (perms.sharedPermId.isNotBlank()) "共享车·仅查看" else "仅查看"
-                binding.tvUpdateTime.text = "$extra：当前账号无「车辆控制」权限"
-                binding.tvUpdateTime.setTextColor(0xFFE53935.toInt())
+                binding.tvUpdateTime.text = "$extra · 当前账号仅可查看车况"
+                binding.tvUpdateTime.setTextColor(resources.getColor(R.color.ui_danger, theme))
                 Log.w("CarCtrl", "无控车权限，perms=${perms.codes}")
             }
         }
@@ -439,14 +450,14 @@ class MainActivity : AppCompatActivity() {
 
         // 车内温度
         currentTempSetting = if (status.temperature in 16..35) status.temperature else 25
-        binding.tvTempLabel.text = "车内温度${status.temperature}°"
+        binding.tvTempLabel.text = "车内温度 ${status.temperature}°"
         binding.tvTempValue.text = "${currentTempSetting}°"
 
         // 胎压状态：任一胎压 < 2.0 bar → 异常黄色，全部 >= 2.0 → 正常绿色
         val tyreOk = status.isTyrePressureOk()
         binding.tvTyreStatus.text = if (tyreOk) "胎压正常" else "胎压异常"
         binding.tvTyreStatus.setTextColor(
-            resources.getColor(if (tyreOk) R.color.success else R.color.warning, null)
+            resources.getColor(if (tyreOk) R.color.ui_success else R.color.ui_warning, theme)
         )
 
         // 引擎状态
@@ -466,12 +477,18 @@ class MainActivity : AppCompatActivity() {
         val stale = carDataAgeMinutes(fresh)
         binding.tvUpdateTime.text = when {
             fresh.isBlank() -> "更新于 " + sdf.format(Date())
-            stale != null && stale > 30 -> "车况 ${fresh.take(16)}（${stale / 60} 小时前·车辆离线）"
-            stale != null && stale > 3 -> "车况 ${fresh.take(16)}（${stale} 分钟前）"
+            stale != null && stale > 30 -> {
+                val age = if (stale >= 60) "已离线 ${stale / 60} 小时" else "已离线 $stale 分钟"
+                "车辆离线 · ${fresh.take(16)}\n$age"
+            }
+            stale != null && stale > 3 -> "车况 ${fresh.take(16)}\n$stale 分钟前"
             else -> "车况 ${fresh.take(16)}"
         }
         binding.tvUpdateTime.setTextColor(
-            if (stale != null && stale > 30) 0xFFE53935.toInt() else 0xFF8A8A9A.toInt()
+            resources.getColor(
+                if (stale != null && stale > 30) R.color.ui_danger else R.color.ui_text_secondary,
+                theme
+            )
         )
     }
 
