@@ -5,6 +5,8 @@ output/
 .gradle/
 .gradle-cache/
 *.apk
+# 发布产物随仓库提交
+!release/*.apk
 *.aab
 *.ap_
 *.dex

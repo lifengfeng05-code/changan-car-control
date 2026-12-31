@@ -50,8 +50,8 @@ push_frida.bat com.changan.uni
 ```
 [DUMP] ----------------------------------------------
 [DUMP] OKHTTP POST https://m.iov.changan.com.cn/api/car/secretControl?...
-[DUMP] HEADERS vcs-app-id: uni | X-VCS-User-Token: eyJ... | Content-Type: application/json
-[DUMP] BODY {"carId":"5d07...","cmd":"UnLockDoor","pinVerifyCode":"...","sign":"..."}
+[DUMP] HEADERS vcs-app-id: uni | X-VCS-User-Token: <token> | Content-Type: application/json
+[DUMP] BODY {"carId":"<carId>","cmd":"UnLockDoor","pinVerifyCode":"...","sign":"..."}
 [DUMP] CIPHER AES/CBC/PKCS5Padding  in=128B out=160B
 [DUMP] TLS_PLAINTEXT (512B)
 [DUMP] POST /api/car/secretControl HTTP/1.1 ...

@@ -18,6 +18,16 @@
 
 ---
 
+## 界面预览
+
+| 主页（上半屏） | 主页（下半屏） |
+| --- | --- |
+| ![主页](docs/screenshots/main-home.png) | ![主页下半屏](docs/screenshots/main-lower.png) |
+
+截图中的里程、油量、时间和位置均为虚构示例，运行时数据来自云端车况接口。
+
+---
+
 ## 协议要点（以还原出的 `axios/http.js` 为准）
 
 | 项 | 值 |
@@ -102,11 +112,11 @@ ChanganCarControl_build2/
 
 本机**没有 Android Studio**，用的是便携工具链（已装好）：
 
-| 组件 | 路径 |
+| 组件 | 说明 |
 | --- | --- |
-| JDK 17 | `F:\tools\jdk-17.0.20.1+1` |
-| Android SDK | `F:\android-sdk`（platform 34/35、build-tools 34） |
-| Gradle | `F:\android-sdk\gradle-8.2` |
+| JDK 17 | 设 `JAVA_HOME` |
+| Android SDK | platform 34、build-tools 34，路径写进 `local.properties`（已在 `.gitignore`） |
+| Gradle | 用仓库自带 `gradlew.bat` |
 
 ```bat
 build.bat              :: 出 debug APK
@@ -116,16 +126,33 @@ build.bat release      :: 出 release APK（R8 混淆）
 手动：
 
 ```bat
-set JAVA_HOME=F:\tools\jdk-17.0.20.1+1
-set GRADLE_USER_HOME=F:\tools\gradle-home
-F:\android-sdk\gradle-8.2\bin\gradle.bat assembleDebug
+set JAVA_HOME=<JDK 17 路径>
+.\gradlew.bat assembleDebug
+.\gradlew.bat assembleRelease   :: R8 混淆，产物在 app\build\outputs\apk\release\
 ```
 
 编译前可先跑静态校验（秒级定位漏改引用）：`python tools\verify_merge.py`
 
-已产出 **v1.3.0-merge debug APK（9.9 MB，`com.changancar.control` versionCode 11）**，
+当前版本 **v2.2.0-backscreen**（`com.changancar.control` versionCode 35，release APK 约 5.6 MB，主界面已重做为卡片式布局），
 详见 **[docs/BUILD.md](docs/BUILD.md)**。`settings.gradle.kts` 已配阿里云镜像，
 `org.json` 改为 `compileOnly`（Android 自带，避免 duplicate class）。
+
+## 发布产物
+
+| 项 | 值 |
+| --- | --- |
+| 文件 | [`release/app-release.apk`](release/app-release.apk) |
+| 版本 | versionName `2.2.0-backscreen` / versionCode 35 |
+| 体积 | 5.6 MB（5888455 字节） |
+| SHA-256 | `C2958590EAD7DD88377069DEB557BE039987CC4B22BFB4900D9E7F6919AA7DA1` |
+
+安装到已连接 ADB 的手机：
+
+```bat
+adb install -r release\app-release.apk
+```
+
+release 包沿用 Android 调试签名（`signingConfig = signingConfigs.getByName("debug")`），只适合自用安装；仓库不含签名证书与密码。
 
 ## 排障
 
@@ -153,3 +180,5 @@ F:\android-sdk\gradle-8.2\bin\gradle.bat assembleDebug
 ## 说明
 
 仅供个人车辆自用与研究。长安汽车及相关商标归其权利人所有。
+
+仓库已做脱敏处理：文档与注释里的 VIN、车牌、carId、经纬度、里程、接口令牌等均替换为占位符或虚构示例，`CryptoUtils` 中历史遗留的 appId/appSecret 与示例 VIN 已删除，未包含任何签名证书、登录账号或密码。代码里保留的固定串只有官方 App 公开调用串里的 OAuth `client_id`，它是 token 刷新接口的必传参数。

@@ -257,15 +257,15 @@ POST /app2/api/car/data?carId=..&keys=*   → 200，返回 170+ 字段
 
 **③ 车况字段重写（真机 + 官方 H5 双证）**
 
-真机返回（节选）：
+真机返回结构（节选，数值已替换为虚构示例）：
 
 ```json
-{"fuelLeftover":45.0,"remainedOilMile":650,"totalOdometer":43533.2,
+{"fuelLeftover":45.0,"remainedOilMile":650,"totalOdometer":12345.6,
  "engineStatus":2,"engineSpeed":618,"air":{"temperature":"26","status":"0","wind":"3"},
  "door":0,"window":"0","driverDoor":0,"leftRearDoor":0,"passengerDoor":0,"rightRearDoor":0,
  "diverWindow":0,"leftRearWindow":0,"passengerWindow":0,"rightRearWindow":0,
- "sunroof":0,"trunk":0,"lfTyrePressure":238,"rfTyrePressure":238,"lrTyrePressure":244,"rrTyrePressure":241,
- "lat":30.2288016,"lng":120.380245,"gpsTime":"2026-10-31 08:16:04","vehicleTemperature":34.0,
+ "sunroof":0,"trunk":0,"lfTyrePressure":240,"rfTyrePressure":240,"lrTyrePressure":240,"rrTyrePressure":240,
+ "lat":39.908700,"lng":116.397500,"gpsTime":"2026-01-01 09:00:00","vehicleTemperature":26.0,
  "remainingFuel":100,"batteryVoltage":12.1,"keyAlarm":2,"seatHeatingOrVentilation":1,"seriesCode":"C281"}
 ```
 
@@ -288,9 +288,9 @@ trunk     = !s.trunk ; airWindow = !s.sunroof
 POST /app2/api/control/execute?carId=..&cmd=NoSuchCommandXYZ
   → {"code":40005,"msg":"缺少必填参数：pinVerifyCode"}          ← 先校验 PIN，再看 cmd
 POST /app2/api/control/check-pin?pin=123456
-  → {"code":5,"msg":"请先设置控车码"}                            ← 这台车还没设过控车码
+  → {"code":5,"msg":"请先设置控车码"}                            ← 该车尚未设置控车码
 POST /app2/api/control/createPinVerifyCode
-  → {"code":0,"data":"2116359125691678720::b6069c3f…"}          ← 已向绑定手机下发设置短信
+  → {"code":0,"data":"<id>::<token>…"}                          ← 已向绑定手机下发设置短信
 POST /app2/api/control/set-pin?pin=..&authCode=..
   → {"code":-1000,"msg":"密钥已过期，请重新请求"}                 ← 需要 createPinVerifyCode 的令牌一起提交
 ```
@@ -305,8 +305,8 @@ POST /app2/api/control/set-pin?pin=..&authCode=..
 **⑤ 车辆列表的真实字段**
 
 ```
-carId 5d0754a5…  vin LS5A2DKE8NA364695  plateNumber 贵A1A2G0
-seriesName UNI-V  confName 尊贵型 2022款  isNev 0  pin "empty"
+carId <已脱敏>  vin <17 位车架号>  plateNumber <车牌号>
+seriesName <车系>  confName <配置>  isNev 0  pin "empty"
 funCode {…}  // 每车能力位：blueKeyControl / control/remoteControl1 / home-newIndex 等页面级开关
 ```
 
@@ -357,11 +357,11 @@ frida -U -f com.changan.uni -l tools/frida_dump_okhttp.js --no-pause
 
 | 功能 | 接口 | 真机验证结果 |
 | --- | --- | --- |
-| 车辆位置 | `GET /app2/api/car/location` | `萧山区红文路191号2栋 / 杭州市330109 / 30.232733,120.391134 / 0.0km/h / 11:04:48` |
-| 用车报告 | `GET /app2/api/car-report/car-report-day?queryDay=yyyyMMdd` | 当天返回 `{}`（**报告要收车后才生成**），自动回退最近 7 天：10-30 有 `评分100 / 里程33km / 油耗7.0 / 时长1.00h` |
-| 里程油耗趋势 | `GET /app2/api/car-report/car-energy-trend?queryType=1` | 7 个月：980/720/403/672/605/697/762 km，油耗 6.9→7.0，同车系均值 7.6 |
+| 车辆位置 | `GET /app2/api/car/location` | 返回 `地址 / 行政区划码 / 经纬度 / 车速 / 更新时间`（示例 `示例路 1 号 / 110105 / 39.908700,116.397500 / 0.0km/h / 09:00:00`） |
+| 用车报告 | `GET /app2/api/car-report/car-report-day?queryDay=yyyyMMdd` | 当天返回 `{}`（**报告要收车后才生成**），自动回退最近 7 天：某日有 `评分100 / 里程33km / 油耗7.0 / 时长1.00h` |
+| 里程油耗趋势 | `GET /app2/api/car-report/car-energy-trend?queryType=1` | 7 个月：`500/520/480/560/540/590/610` km（示例值），油耗 6.9→7.0，同车系均值 7.6 |
 | 车辆自检 | `POST /appserver/api/carcheck/getCheckResult` | `score 100 / status normal / 正常项10 / 风险项0 / 11:05:21` |
-| 保养记录 | `GET /mt/uc/api/maintenance/history` | **需要车主实名账号**：车主 token 有数据（41608km 例行保养、杭州共盛车业），共享/未实名账号回 `车辆信息获取异常` |
+| 保养记录 | `GET /mt/uc/api/maintenance/history` | **需要车主实名账号**：车主 token 能拿到记录（如某里程的例行保养条目），共享/未实名账号回 `车辆信息获取异常` |
 | 轨迹开关 | `GET /app2/api/trajectory/status` | `switchStatus:0`（未开启） |
 | 轨迹明细 | `/appserver/api/cardata/historyTrackDetail` | 500（参数结构未知，暂缓） |
 
@@ -390,8 +390,7 @@ https://webrd0{1..4}.is.autonavi.com/appmaptile?lang=zh_cn&size=1&scale=1&style=
   （官方 APK 里的 `libJni_wgs2gcj.so` 就是干这个；不纠偏会偏几百米）
 - 「用高德/百度地图打开」按钮：`androidamap://` → `baidumap://` → `uri.amap.com` 三级降级
 
-真机验证：萧山区红文路191号2栋 → 地图上落在 `萧清大道 G104 / 杭申大厦 / 红来草莓采摘园` 一带，
-标记点与地址吻合。
+真机验证：云端返回的地址能落到地图对应道路上，标记点与地址吻合（地址为个人位置，此处不保留）。
 
 **踩到一个很隐蔽的坑（已修，影响面很大）**
 
@@ -420,8 +419,8 @@ Security.removeProvider("BC"); Security.removeProvider("BouncyCastle")
 
 | 卡片 | 接口 | 真机数据 |
 | --- | --- | --- |
-| 月度用车报告 | `GET /app2/api/car-report/car-report-month?queryMonth=yyyyMM` | 2026-09：评分均值 95 / 最高 100、里程 762km、油耗 7.0、碳减排 15.8kg（优于 0.77%）、超圈层 8 个百分点、最早出行 09-24 05:54 |
-| 里程排名 | `GET /app2/api/car-report/mileage-rank-my?month=yyyyMM` | 761.8km → 杭州市第 713 名（超 73%）、浙江省第 4701（超 78%）、全国第 72437（超 67%） |
+| 月度用车报告 | `GET /app2/api/car-report/car-report-month?queryMonth=yyyyMM` | 返回评分均值 / 最高分、里程、油耗、碳减排、超圈层比例、最早出行时间等字段 |
+| 里程排名 | `GET /app2/api/car-report/mileage-rank-my?month=yyyyMM` | 返回里程与市/省/全国排名（含超越百分比） |
 
 坑：排名接口的参数名是 `month`，月报是 `queryMonth`，两个都校验严格（缺了直接 40005 说缺哪个）。
 
@@ -498,9 +497,9 @@ carId + cmd + pin=RSA(控车码) + pinVerifyCode=<本次新取的 vc>
 
 ```
 GET  /app2/api/security/key            → 260B 公钥
-POST /app2/api/control/createPinVerifyCode form{carId} → "2116376656853942272::7f5add78…"
+POST /app2/api/control/createPinVerifyCode form{carId} → "<id>::<token>…"
 POST /app2/api/control/execute        form{carId, cmd, pin=RSA(172B), pinVerifyCode=vc}
-   → {"code":0,"msg":"指令发送成功","data":{"taskId":"…_20261031114810_276","handleStatus":"Initialized"}}
+   → {"code":0,"msg":"指令发送成功","data":{"taskId":"…_<yyyymmddHHMMSS>_<seq>","handleStatus":"Initialized"}}
 ```
 
 **2.0.2 —— RunFailure/1015 不要傻等**

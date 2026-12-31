@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ripple xmlns:android="http://schemas.android.com/apk/res/android"
-    android:color="@color/bg_button_pressed">
+    android:color="#18245BFF">
     <item>
         <shape android:shape="rectangle">
-            <solid android:color="@color/bg_button" />
-            <corners android:radius="16dp" />
+            <solid android:color="@color/ui_surface_muted" />
+            <corners android:radius="18dp" />
         </shape>
     </item>
 </ripple>

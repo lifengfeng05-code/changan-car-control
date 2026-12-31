@@ -23,13 +23,13 @@ import javax.crypto.spec.SecretKeySpec
  */
 object CryptoUtils {
 
-    /** @deprecated 网关已不使用签名，保留仅为兼容旧代码 */
+    /** 历史遗留的 appId，已从仓库移除，保留空值仅为兼容旧调用 */
     @Deprecated("网关不使用签名，见本文件头注释", level = DeprecationLevel.WARNING)
-    private const val APP_ID = "0a7058f2fcd72ee8f98c7847085b6307"
+    private const val APP_ID = ""
 
-    /** @deprecated 同上 */
+    /** 历史遗留的 appSecret，已从仓库移除 */
     @Deprecated("网关不使用签名，见本文件头注释", level = DeprecationLevel.WARNING)
-    private const val APP_SECRET = "AFB17D724B5EC7CDC2142D2F012B9B44"
+    private const val APP_SECRET = ""
 
     private const val NONCE_CHARS = "ABCDEFGHJKMNPQRSTWXYZabcdefhijkmnprstwxyz23456789"
 
@@ -140,7 +140,7 @@ object CryptoUtils {
      */
     @Deprecated("改用 CarApiClient 的 vcs-app-id + token 头", level = DeprecationLevel.WARNING)
     fun getRequestHeaders(vin: String?, token: String?): Map<String, String> {
-        val clientId = vin ?: "LS4ASE2E5NB352136"
+        val clientId = vin ?: ""
         val timestamp = System.currentTimeMillis().toString()
         val nonce = generateNonce(6)
         

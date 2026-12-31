@@ -523,7 +523,7 @@ object CarApiClient {
      *
      * 返回示例（真机，共享来的车）：
      *   perms = [car_manual, car_condition, car_dg, basic]
-     *   sharedPermId = 1969273747707207680
+     *   sharedPermId = <已脱敏>
      *
      * 注意：**控车需要 car_control**。共享用户默认没有它，此时
      *   /api/car/controlAuth → {"code":4,"msg":"越权操作"}
