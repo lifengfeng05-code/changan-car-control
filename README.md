@@ -5,6 +5,8 @@
 > **v1.1 协议修正版**：本次把逆向确证结果合并进来，修掉了 4 处错误协议与 8 个未定义常量
 > （此前源码编译不过，仓库里的 `app-debug.apk` 是改动前的历史产物）。
 > 逐条对照见 **[docs/MERGE.md](docs/MERGE.md)**；逆向全文见 **[docs/REPORT.md](docs/REPORT.md)**。
+> 另一客户端变体（`io.github.aw1y2z.changan` 1.1.5，`inCall` + VCS-HMAC 签名 + openc 网关）的
+> MQTT / 数字钥匙 / native 常量表详见 **[docs/NATIVE-CLIENT.md](docs/NATIVE-CLIENT.md)**。
 
 ## 核心特性
 

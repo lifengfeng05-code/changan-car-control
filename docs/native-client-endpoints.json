@@ -1,0 +1,121 @@
+{
+  "app": {
+    "package": "io.github.aw1y2z.changan",
+    "version": "1.1.5 (183)",
+    "business_package_in_native": "com.changan.uni"
+  },
+  "hosts": {
+    "openc": "https://open.iov.changan.com.cn",
+    "app2": "https://m.iov.changan.com.cn",
+    "incall": "https://incallapi.changan.com.cn",
+    "uni": "https://api.uni.changan.com.cn",
+    "img": "https://img.uni.changan.com.cn/",
+    "dk_server": "dck3.iov.changan.com.cn:443",
+    "dk_tls": "cywall3.iov.changan.com.cn:443"
+  },
+  "auth": {
+    "openc": {
+      "headers": ["X-VCS-User-Access-Token", "X-VCS-Timestamp", "X-VCS-Nonce"],
+      "authorization": "VCS-HMAC-SHA256 Signature=<hmac_sha256(secret_key, \"VCS-HMAC-SHA256\\n\"+ts+\"\\n\"+sha256(canonical))>",
+      "secret_key_from": "POST /oauth/token -> secret_key"
+    },
+    "app2": {
+      "headers": {"vcs-app-id": "inCall", "charset": "utf-8", "content-type": "application/x-www-form-urlencoded"},
+      "user_agent": "Mozilla/5.0 (Linux; Android 13; 2211133C) AppleWebKit/537.36 MicroMessenger/8.0.80 MiniProgramEnv/android",
+      "control_crypto": "RSA/ECB/OAEPWithSHA-256AndMGF1Padding -> param s"
+    },
+    "uni": {
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "codelab": "codelabs",
+        "x-tenant-app": "ca-boot-ui-yunli-app",
+        "appversion": "3.1.0",
+        "loginchannel": "3005"
+      },
+      "sign": "MD5(json + timestamp + 'hyzh-unistar-5KWJKH291IvadR').toUpperCase()",
+      "body": "{\"paramEncr\": base64(AES/CBC/PKCS5(key=timestamp+\"aaa\", iv=key[0:16], json))}"
+    }
+  },
+  "endpoints": [
+    {"host": "uni", "method": "POST", "path": "/login/getSmsCode", "params": ["phone"]},
+    {"host": "uni", "method": "POST", "path": "/login/getSmsCodeNew", "params": ["phone", "graphicsKey", "graphicsCode"]},
+    {"host": "uni", "method": "POST", "path": "/login/getUNISmsCode", "params": ["phone"]},
+    {"host": "uni", "method": "POST", "path": "/login/loginBySmsCode", "params": ["phone", "smsCode"]},
+    {"host": "uni", "method": "POST", "path": "/login/getCacToken", "params": ["refreshToken"]},
+    {"host": "uni", "method": "POST", "path": "/user/myInfo", "params": ["token"], "note": "j() 统一走 POST"},
+    {"host": "uni", "method": "POST", "path": "/appinit/getpktriple", "params": []},
+
+    {"host": "openc", "method": "POST", "path": "/oauth/api/qrcode/generate", "params": ["client_id", "device_id", "size", "state", "appCode", "timestamp", "nonce", "sign"]},
+    {"host": "openc", "method": "GET", "path": "/oauth/api/qrcode/getQrcodeStatusNoBackend", "params": ["qrcodeId", "timestamp", "nonce", "sign"]},
+    {"host": "incall", "method": "POST", "path": "/oauth/api/qrcode/authorize", "params": ["token", "qrcodeId"]},
+    {"host": "openc", "method": "POST", "path": "/oauth/token", "params": ["client_id", "client_secret", "grant_type", "redict_uri", "code"]},
+
+    {"host": "openc", "method": "GET", "path": "/openc-apigw/baseMeta/api/v1/car/getCarListByBrandCode", "params": []},
+    {"host": "openc", "method": "GET", "path": "/openc-apigw/vot-api-server/api/v1/product/getProtocolTypeByCarId", "params": ["carId"]},
+    {"host": "openc", "method": "GET", "path": "/openc-apigw/vot-connect-auth-center/api/v1/auth/getAuthTokenByUserId", "params": ["uid"]},
+    {"host": "openc", "method": "POST", "path": "/openc-apigw/vot-connect-conf-center/api/v1/device/getConnConf", "body": ["tuid", "carId", "deviceId", "deviceType"]},
+    {"host": "openc", "method": "POST", "path": "/openc-apigw/fc/api/v2/open/information/getReceiverInformations", "params": ["infoTrackIds", "readStatus", "trackUserId", "realReceiverId"]},
+    {"host": "openc", "method": "POST", "path": "/openc-apigw/fc/api/v2/open/information/updateInformationStatus", "body": ["infoTrackIds", "readStatus", "trackUserId", "realReceiverId"]},
+    {"host": "openc", "method": "POST", "path": "/openc-apigw/shtu/api/v2/open/car/get-car-condition-map", "params": ["carId"]},
+    {"host": "openc", "method": "POST", "path": "/openc-apigw/vrtm-agent/api/v2/open/car-control/{action}", "body": ["mapArgsJson", "senderType", "cmd", "carId"]},
+    {"host": "openc", "method": "GET", "path": "/openc-apigw/vrtm-agent/api/v2/open/car-control/get-control-result", "params": ["taskId"]},
+
+    {"host": "openc", "method": "POST", "path": "/open/api/v1.0/car/getList", "params": ["accessToken", "pageSize", "pageIndex"]},
+    {"host": "openc", "method": "POST", "path": "/open/api/v1.0/user/getUserInfo", "params": ["accessToken"]},
+
+    {"host": "app2", "method": "POST", "path": "/app2/api/user/login/code", "params": ["mobile"]},
+    {"host": "app2", "method": "POST", "path": "/app2/api/v2/user/login", "params": ["phone", "verifyCode", "needToken", "isNev", "type"]},
+    {"host": "app2", "method": "GET", "path": "/cac/api/v1/oauth2/refresh_token", "params": ["refresh_token", "client_id"]},
+    {"host": "app2", "method": "POST", "path": "/api/user/logout", "params": ["token", "isNev", "type"]},
+    {"host": "app2", "method": "GET", "path": "/app2/api/user/info", "params": ["token"]},
+    {"host": "app2", "method": "GET", "path": "/app2/api/user/cars", "params": ["token", "isNev", "type"]},
+    {"host": "app2", "method": "GET", "path": "/app2/api/car/data", "params": ["carId", "keys"]},
+    {"host": "app2", "method": "GET", "path": "/app2/api/car/location", "params": ["carId", "mapType"]},
+    {"host": "app2", "method": "GET", "path": "/app2/api/v2/pin/get-pin-set", "params": ["carId"]},
+    {"host": "app2", "method": "GET", "path": "/app2/api/v2/security/key", "params": ["token", "carId"]},
+    {"host": "app2", "method": "POST", "path": "/app2/api/control/createPinVerifyCode", "params": ["token", "isNev", "type"]},
+    {"host": "app2", "method": "POST", "path": "/app2/api/control/execute", "params": ["carId", "token", "isNev", "type", "s"]},
+    {"host": "app2", "method": "POST", "path": "/app2/api/v3/control/execute", "params": ["carId", "token", "isNev", "type", "s"]},
+    {"host": "app2", "method": "POST", "path": "/app2/api/v5/control/execute", "params": ["carId", "token", "isNev", "type", "s"]},
+    {"host": "app2", "method": "GET", "path": "/app2/api/driving", "params": ["carId", "startDate", "endDate"]},
+    {"host": "app2", "method": "GET", "path": "/app2/api/resource/list", "params": []},
+    {"host": "app2", "method": "GET", "path": "/app2/api/file/2d_model", "params": []},
+    {"host": "app2", "method": "GET", "path": "/appserver/api/file/getMediaFilesByUserIdAndCarId", "params": []},
+    {"host": "app2", "method": "GET", "path": "/appserver/api/car/getControlActionHistory", "params": []},
+    {"host": "app2", "method": "GET", "path": "/api/car/getControlInfo", "params": []},
+
+    {"host": "app2", "method": "POST", "path": "/app2/api/dk/key/register", "params": ["token", "s"]},
+    {"host": "app2", "method": "POST", "path": "/app2/api/dk/key/share-key", "params": ["token", "s"]},
+    {"host": "app2", "method": "POST", "path": "/app2/api/dk/key/query-key", "params": ["token", "s"]},
+    {"host": "app2", "method": "POST", "path": "/app2/api/dk/key/get-share-record", "params": ["token", "s"]},
+    {"host": "app2", "method": "POST", "path": "/app2/api/dk/key/download-share-key", "params": ["token", "s"]}
+  ],
+  "control_actions": {
+    "lockDoor": "LockDoor", "unLockDoor": "UnLockDoor", "openEngine": "OpenEngine",
+    "closeEngine": "CloseEngine", "openWindow": "OpenWindow", "closeWindow": "CloseWindow",
+    "windowSlit": "WindowSlit", "openDormer": "OpenDormer", "closeDormer": "CloseDormer",
+    "whistle": "Whistle", "flashLight": "FlashLight", "remoteSearchCar": "RemoteSearchCar",
+    "openAir": "OpenAir", "closeAir": "CloseAir", "openTrunk": "OpenTrunk", "closeTrunk": "CloseTrunk"
+  },
+  "control_cmd_app2": {"00": "unlock", "01": "lock", "02": "open_window", "03": "close_window", "04": "open_trunk"},
+  "mqtt": {
+    "broker_source": "POST /openc-apigw/vot-connect-conf-center/api/v1/device/getConnConf -> mqttConnectionInfos[0].clusterInfos[0].brokerUrl (default port 8883, ssl://)",
+    "client_id": "{tuid}_{deviceUuid}_watchCtrl",
+    "username": "{tuid}",
+    "password": "authToken from /openc-apigw/vot-connect-auth-center/api/v1/auth/getAuthTokenByUserId",
+    "keepalive": 60,
+    "subscribe": ["$vdp/{did}/loginout/res", "$vdp/{did}/properties/get/res", "$vdp/{did}/properties/report", "$vdp/{did}/properties/set/res"],
+    "publish": ["$vdp/{did}/loginout/req", "$vdp/{did}/properties/get/req"],
+    "crypto": "AES/CBC/PKCS5 key=secretKey(loginout/res) iv=MD5(requestId r); payload gzip+base64"
+  },
+  "constants": {
+    "appkey": "WYYL",
+    "oauth_client_id": "b235afd313004785bfde580c188c47bb",
+    "oauth_client_secret": "YjIzNWFmZDMxMzAwNDc4NQ==",
+    "app2_refresh_client_id": "bce34639784c4b159e7ebeda9a5d13bb",
+    "uni_sign_salt": "hyzh-unistar-5KWJKH291IvadR",
+    "dkcore_xor_key": "c7f1a93b5e2d8046",
+    "ble_mac": "84:C6:92:31:C9:74",
+    "ble_service_uuids": ["160edd70-4d08-401d-b994-7c905c171728", "5db803c8-3db3-49c8-983f-af3ed48ce849", "5701cebb-6dac-44e5-80a3-42ca901c06ad"]
+  }
+}
